@@ -1,0 +1,959 @@
+2025-11-07 19:44:28,294 - INFO -       customerID  gender  SeniorCitizen Partner Dependents  tenure PhoneService  ... PaperlessBilling              PaymentMethod MonthlyCharges TotalCharges Churn YearStayed     sim
+0     7590-VHVEG  Female              0     Yes         No       1           No  ...              Yes           Electronic check          29.85        29.85    No       2015     Jio
+1     5575-GNVDE    Male              0      No         No      34          Yes  ...               No               Mailed check          56.95       1889.5    No       2017  Airtel
+2     3668-QPYBK    Male              0      No         No       2          Yes  ...              Yes               Mailed check          53.85       108.15   Yes       2015      Vi
+3     7795-CFOCW    Male              0      No         No      45           No  ...               No  Bank transfer (automatic)          42.30      1840.75    No       2018  Airtel
+4     9237-HQITU  Female              0      No         No       2          Yes  ...              Yes           Electronic check          70.70       151.65   Yes       2015  Airtel
+...          ...     ...            ...     ...        ...     ...          ...  ...              ...                        ...            ...          ...   ...        ...     ...
+7038  6840-RESVB    Male              0     Yes        Yes      24          Yes  ...              Yes               Mailed check          84.80       1990.5    No       2016      Vi
+7039  2234-XADUH  Female              0     Yes        Yes      72          Yes  ...              Yes    Credit card (automatic)         103.20       7362.9    No       2020      Vi
+7040  4801-JZAZL  Female              0     Yes        Yes      11           No  ...              Yes           Electronic check          29.60       346.45    No       2015      Vi
+7041  8361-LTMKD    Male              1     Yes         No       4          Yes  ...              Yes               Mailed check          74.40        306.6   Yes       2015    BSNL
+7042  3186-AJIEK    Male              0      No         No      66          Yes  ...              Yes  Bank transfer (automatic)         105.65       6844.5    No       2020     Jio
+
+[7043 rows x 23 columns]
+2025-11-07 19:44:28,304 - INFO -       customerID  gender  SeniorCitizen Partner Dependents  tenure PhoneService  ... PaperlessBilling              PaymentMethod MonthlyCharges TotalCharges Churn YearStayed     sim
+0     7590-VHVEG  Female              0     Yes         No       1           No  ...              Yes           Electronic check          29.85        29.85    No       2015     Jio
+1     5575-GNVDE    Male              0      No         No      34          Yes  ...               No               Mailed check          56.95       1889.5    No       2017  Airtel
+2     3668-QPYBK    Male              0      No         No       2          Yes  ...              Yes               Mailed check          53.85       108.15   Yes       2015      Vi
+3     7795-CFOCW    Male              0      No         No      45           No  ...               No  Bank transfer (automatic)          42.30      1840.75    No       2018  Airtel
+4     9237-HQITU  Female              0      No         No       2          Yes  ...              Yes           Electronic check          70.70       151.65   Yes       2015  Airtel
+...          ...     ...            ...     ...        ...     ...          ...  ...              ...                        ...            ...          ...   ...        ...     ...
+7038  6840-RESVB    Male              0     Yes        Yes      24          Yes  ...              Yes               Mailed check          84.80       1990.5    No       2016      Vi
+7039  2234-XADUH  Female              0     Yes        Yes      72          Yes  ...              Yes    Credit card (automatic)         103.20       7362.9    No       2020      Vi
+7040  4801-JZAZL  Female              0     Yes        Yes      11           No  ...              Yes           Electronic check          29.60       346.45    No       2015      Vi
+7041  8361-LTMKD    Male              1     Yes         No       4          Yes  ...              Yes               Mailed check          74.40        306.6   Yes       2015    BSNL
+7042  3186-AJIEK    Male              0      No         No      66          Yes  ...              Yes  Bank transfer (automatic)         105.65       6844.5    No       2020     Jio
+
+[7043 rows x 23 columns]
+2025-11-07 19:44:28,314 - ERROR - <class 'ValueError'> at line 16: y should be a 1d array, got an array of shape (7043, 23) instead.
+2025-11-07 19:45:16,939 - INFO -       customerID  gender  SeniorCitizen Partner Dependents  tenure PhoneService  ... PaperlessBilling              PaymentMethod MonthlyCharges TotalCharges Churn YearStayed     sim
+0     7590-VHVEG  Female              0     Yes         No       1           No  ...              Yes           Electronic check          29.85        29.85    No       2015     Jio
+1     5575-GNVDE    Male              0      No         No      34          Yes  ...               No               Mailed check          56.95       1889.5    No       2017  Airtel
+2     3668-QPYBK    Male              0      No         No       2          Yes  ...              Yes               Mailed check          53.85       108.15   Yes       2015      Vi
+3     7795-CFOCW    Male              0      No         No      45           No  ...               No  Bank transfer (automatic)          42.30      1840.75    No       2018  Airtel
+4     9237-HQITU  Female              0      No         No       2          Yes  ...              Yes           Electronic check          70.70       151.65   Yes       2015  Airtel
+...          ...     ...            ...     ...        ...     ...          ...  ...              ...                        ...            ...          ...   ...        ...     ...
+7038  6840-RESVB    Male              0     Yes        Yes      24          Yes  ...              Yes               Mailed check          84.80       1990.5    No       2016      Vi
+7039  2234-XADUH  Female              0     Yes        Yes      72          Yes  ...              Yes    Credit card (automatic)         103.20       7362.9    No       2020      Vi
+7040  4801-JZAZL  Female              0     Yes        Yes      11           No  ...              Yes           Electronic check          29.60       346.45    No       2015      Vi
+7041  8361-LTMKD    Male              1     Yes         No       4          Yes  ...              Yes               Mailed check          74.40        306.6   Yes       2015    BSNL
+7042  3186-AJIEK    Male              0      No         No      66          Yes  ...              Yes  Bank transfer (automatic)         105.65       6844.5    No       2020     Jio
+
+[7043 rows x 23 columns]
+2025-11-07 19:45:16,949 - INFO -       customerID  gender  SeniorCitizen Partner Dependents  tenure PhoneService  ... PaperlessBilling              PaymentMethod MonthlyCharges TotalCharges Churn YearStayed     sim
+0     7590-VHVEG  Female              0     Yes         No       1           No  ...              Yes           Electronic check          29.85        29.85    No       2015     Jio
+1     5575-GNVDE    Male              0      No         No      34          Yes  ...               No               Mailed check          56.95       1889.5    No       2017  Airtel
+2     3668-QPYBK    Male              0      No         No       2          Yes  ...              Yes               Mailed check          53.85       108.15   Yes       2015      Vi
+3     7795-CFOCW    Male              0      No         No      45           No  ...               No  Bank transfer (automatic)          42.30      1840.75    No       2018  Airtel
+4     9237-HQITU  Female              0      No         No       2          Yes  ...              Yes           Electronic check          70.70       151.65   Yes       2015  Airtel
+...          ...     ...            ...     ...        ...     ...          ...  ...              ...                        ...            ...          ...   ...        ...     ...
+7038  6840-RESVB    Male              0     Yes        Yes      24          Yes  ...              Yes               Mailed check          84.80       1990.5    No       2016      Vi
+7039  2234-XADUH  Female              0     Yes        Yes      72          Yes  ...              Yes    Credit card (automatic)         103.20       7362.9    No       2020      Vi
+7040  4801-JZAZL  Female              0     Yes        Yes      11           No  ...              Yes           Electronic check          29.60       346.45    No       2015      Vi
+7041  8361-LTMKD    Male              1     Yes         No       4          Yes  ...              Yes               Mailed check          74.40        306.6   Yes       2015    BSNL
+7042  3186-AJIEK    Male              0      No         No      66          Yes  ...              Yes  Bank transfer (automatic)         105.65       6844.5    No       2020     Jio
+
+[7043 rows x 23 columns]
+2025-11-07 19:45:16,958 - ERROR - <class 'ValueError'> at line 16: y should be a 1d array, got an array of shape (7043, 23) instead.
+2025-11-07 19:47:21,255 - INFO -       customerID  gender  SeniorCitizen Partner Dependents  tenure PhoneService  ... PaperlessBilling              PaymentMethod MonthlyCharges TotalCharges Churn YearStayed     sim
+0     7590-VHVEG  Female              0     Yes         No       1           No  ...              Yes           Electronic check          29.85        29.85    No       2015     Jio
+1     5575-GNVDE    Male              0      No         No      34          Yes  ...               No               Mailed check          56.95       1889.5    No       2017  Airtel
+2     3668-QPYBK    Male              0      No         No       2          Yes  ...              Yes               Mailed check          53.85       108.15   Yes       2015      Vi
+3     7795-CFOCW    Male              0      No         No      45           No  ...               No  Bank transfer (automatic)          42.30      1840.75    No       2018  Airtel
+4     9237-HQITU  Female              0      No         No       2          Yes  ...              Yes           Electronic check          70.70       151.65   Yes       2015  Airtel
+...          ...     ...            ...     ...        ...     ...          ...  ...              ...                        ...            ...          ...   ...        ...     ...
+7038  6840-RESVB    Male              0     Yes        Yes      24          Yes  ...              Yes               Mailed check          84.80       1990.5    No       2016      Vi
+7039  2234-XADUH  Female              0     Yes        Yes      72          Yes  ...              Yes    Credit card (automatic)         103.20       7362.9    No       2020      Vi
+7040  4801-JZAZL  Female              0     Yes        Yes      11           No  ...              Yes           Electronic check          29.60       346.45    No       2015      Vi
+7041  8361-LTMKD    Male              1     Yes         No       4          Yes  ...              Yes               Mailed check          74.40        306.6   Yes       2015    BSNL
+7042  3186-AJIEK    Male              0      No         No      66          Yes  ...              Yes  Bank transfer (automatic)         105.65       6844.5    No       2020     Jio
+
+[7043 rows x 23 columns]
+2025-11-07 19:47:21,265 - INFO -       customerID  gender  SeniorCitizen Partner Dependents  tenure PhoneService  ... PaperlessBilling              PaymentMethod MonthlyCharges TotalCharges Churn YearStayed     sim
+0     7590-VHVEG  Female              0     Yes         No       1           No  ...              Yes           Electronic check          29.85        29.85    No       2015     Jio
+1     5575-GNVDE    Male              0      No         No      34          Yes  ...               No               Mailed check          56.95       1889.5    No       2017  Airtel
+2     3668-QPYBK    Male              0      No         No       2          Yes  ...              Yes               Mailed check          53.85       108.15   Yes       2015      Vi
+3     7795-CFOCW    Male              0      No         No      45           No  ...               No  Bank transfer (automatic)          42.30      1840.75    No       2018  Airtel
+4     9237-HQITU  Female              0      No         No       2          Yes  ...              Yes           Electronic check          70.70       151.65   Yes       2015  Airtel
+...          ...     ...            ...     ...        ...     ...          ...  ...              ...                        ...            ...          ...   ...        ...     ...
+7038  6840-RESVB    Male              0     Yes        Yes      24          Yes  ...              Yes               Mailed check          84.80       1990.5    No       2016      Vi
+7039  2234-XADUH  Female              0     Yes        Yes      72          Yes  ...              Yes    Credit card (automatic)         103.20       7362.9    No       2020      Vi
+7040  4801-JZAZL  Female              0     Yes        Yes      11           No  ...              Yes           Electronic check          29.60       346.45    No       2015      Vi
+7041  8361-LTMKD    Male              1     Yes         No       4          Yes  ...              Yes               Mailed check          74.40        306.6   Yes       2015    BSNL
+7042  3186-AJIEK    Male              0      No         No      66          Yes  ...              Yes  Bank transfer (automatic)         105.65       6844.5    No       2020     Jio
+
+[7043 rows x 23 columns]
+2025-11-07 19:47:21,274 - ERROR - <class 'ValueError'> at line 16: y should be a 1d array, got an array of shape (7043, 23) instead.
+2025-11-07 19:47:21,280 - INFO - One-hot encoded columns: ['InternetService', 'Contract', 'PaymentMethod']
+2025-11-07 19:47:21,280 - INFO - Resulting shape: (7043, 27)
+2025-11-07 19:47:21,286 - INFO - None
+2025-11-07 19:47:21,286 - ERROR - <class 'KeyError'> at line 33: "['Contract'] not found in axis"
+2025-11-07 19:47:21,286 - INFO - Index(['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents',
+       'tenure', 'PhoneService', 'MultipleLines', 'InternetService',
+       'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport',
+       'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling',
+       'PaymentMethod', 'MonthlyCharges', 'TotalCharges', 'Churn',
+       'YearStayed', 'sim'],
+      dtype='object')
+2025-11-07 19:47:21,288 - INFO - (7043, 1)
+2025-11-07 19:47:21,288 - INFO -       Contract
+0          0.0
+1          1.0
+2          0.0
+3          1.0
+4          0.0
+...        ...
+7038       1.0
+7039       1.0
+7040       0.0
+7041       0.0
+7042       2.0
+
+[7043 rows x 1 columns]
+2025-11-07 20:09:30,673 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 20:09:30,675 - INFO - (5634, 1)
+2025-11-07 20:09:30,675 - INFO -       Contract
+2142       1.0
+1623       2.0
+6074       0.0
+1362       0.0
+6754       2.0
+...        ...
+3772       0.0
+5191       2.0
+5226       0.0
+5390       0.0
+860        1.0
+
+[5634 rows x 1 columns]
+2025-11-07 20:09:30,693 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 20:09:30,693 - INFO - Resulting shape: (5634, 26)
+2025-11-07 20:09:30,696 - INFO - None
+2025-11-07 20:09:30,697 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 20:09:30,698 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 20:09:30,699 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 20:09:30,700 - INFO - (1409, 1)
+2025-11-07 20:09:30,700 - INFO -       Contract
+185        0.0
+2715       0.0
+3825       2.0
+1807       0.0
+132        2.0
+...        ...
+6366       2.0
+315        1.0
+2439       1.0
+5002       2.0
+1161       0.0
+
+[1409 rows x 1 columns]
+2025-11-07 20:09:30,710 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 20:09:30,710 - INFO - Resulting shape: (1409, 26)
+2025-11-07 20:09:30,712 - INFO - None
+2025-11-07 20:09:30,713 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 20:09:30,713 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 21:32:41,525 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 21:32:41,528 - INFO - (5634, 1)
+2025-11-07 21:32:41,528 - INFO -       Contract
+2142       1.0
+1623       2.0
+6074       0.0
+1362       0.0
+6754       2.0
+...        ...
+3772       0.0
+5191       2.0
+5226       0.0
+5390       0.0
+860        1.0
+
+[5634 rows x 1 columns]
+2025-11-07 21:32:41,547 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 21:32:41,547 - INFO - Resulting shape: (5634, 26)
+2025-11-07 21:32:41,551 - INFO - None
+2025-11-07 21:32:41,552 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 21:32:41,553 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 21:32:41,554 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 21:32:41,556 - INFO - (1409, 1)
+2025-11-07 21:32:41,556 - INFO -       Contract
+185        0.0
+2715       0.0
+3825       2.0
+1807       0.0
+132        2.0
+...        ...
+6366       2.0
+315        1.0
+2439       1.0
+5002       2.0
+1161       0.0
+
+[1409 rows x 1 columns]
+2025-11-07 21:32:41,569 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 21:32:41,569 - INFO - Resulting shape: (1409, 26)
+2025-11-07 21:32:41,571 - INFO - None
+2025-11-07 21:32:41,572 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 21:32:41,573 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 21:37:11,392 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 21:37:11,394 - INFO - (5634, 1)
+2025-11-07 21:37:11,394 - INFO -       Contract
+2142       1.0
+1623       2.0
+6074       0.0
+1362       0.0
+6754       2.0
+...        ...
+3772       0.0
+5191       2.0
+5226       0.0
+5390       0.0
+860        1.0
+
+[5634 rows x 1 columns]
+2025-11-07 21:37:11,419 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 21:37:11,419 - INFO - Resulting shape: (5634, 26)
+2025-11-07 21:37:11,424 - INFO - None
+2025-11-07 21:37:11,425 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 21:37:11,426 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 21:37:11,427 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 21:37:11,428 - INFO - (1409, 1)
+2025-11-07 21:37:11,428 - INFO -       Contract
+185        0.0
+2715       0.0
+3825       2.0
+1807       0.0
+132        2.0
+...        ...
+6366       2.0
+315        1.0
+2439       1.0
+5002       2.0
+1161       0.0
+
+[1409 rows x 1 columns]
+2025-11-07 21:37:11,441 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 21:37:11,442 - INFO - Resulting shape: (1409, 26)
+2025-11-07 21:37:11,445 - INFO - None
+2025-11-07 21:37:11,445 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 21:37:11,446 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 21:40:18,103 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 21:40:18,104 - INFO - (5634, 1)
+2025-11-07 21:40:18,105 - INFO -       Contract
+2142       1.0
+1623       2.0
+6074       0.0
+1362       0.0
+6754       2.0
+...        ...
+3772       0.0
+5191       2.0
+5226       0.0
+5390       0.0
+860        1.0
+
+[5634 rows x 1 columns]
+2025-11-07 21:40:18,129 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 21:40:18,130 - INFO - Resulting shape: (5634, 26)
+2025-11-07 21:40:18,135 - INFO - None
+2025-11-07 21:40:18,136 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 21:40:18,136 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 21:40:18,138 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 21:40:18,139 - INFO - (1409, 1)
+2025-11-07 21:40:18,139 - INFO -       Contract
+185        0.0
+2715       0.0
+3825       2.0
+1807       0.0
+132        2.0
+...        ...
+6366       2.0
+315        1.0
+2439       1.0
+5002       2.0
+1161       0.0
+
+[1409 rows x 1 columns]
+2025-11-07 21:40:18,153 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 21:40:18,153 - INFO - Resulting shape: (1409, 26)
+2025-11-07 21:40:18,157 - INFO - None
+2025-11-07 21:40:18,158 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 21:40:18,158 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 21:44:34,987 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 21:44:34,989 - INFO - (5634, 1)
+2025-11-07 21:44:34,989 - INFO -       Contract
+2142       1.0
+1623       2.0
+6074       0.0
+1362       0.0
+6754       2.0
+...        ...
+3772       0.0
+5191       2.0
+5226       0.0
+5390       0.0
+860        1.0
+
+[5634 rows x 1 columns]
+2025-11-07 21:44:35,008 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 21:44:35,008 - INFO - Resulting shape: (5634, 26)
+2025-11-07 21:44:35,012 - INFO - None
+2025-11-07 21:44:35,013 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 21:44:35,014 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 21:44:35,016 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 21:44:35,017 - INFO - (1409, 1)
+2025-11-07 21:44:35,018 - INFO -       Contract
+185        0.0
+2715       0.0
+3825       2.0
+1807       0.0
+132        2.0
+...        ...
+6366       2.0
+315        1.0
+2439       1.0
+5002       2.0
+1161       0.0
+
+[1409 rows x 1 columns]
+2025-11-07 21:44:35,028 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 21:44:35,028 - INFO - Resulting shape: (1409, 26)
+2025-11-07 21:44:35,031 - INFO - None
+2025-11-07 21:44:35,032 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 21:44:35,033 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 21:48:05,722 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 21:48:05,724 - INFO - (5634, 1)
+2025-11-07 21:48:05,724 - INFO -       Contract
+2142       1.0
+1623       2.0
+6074       0.0
+1362       0.0
+6754       2.0
+...        ...
+3772       0.0
+5191       2.0
+5226       0.0
+5390       0.0
+860        1.0
+
+[5634 rows x 1 columns]
+2025-11-07 21:48:05,744 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 21:48:05,744 - INFO - Resulting shape: (5634, 26)
+2025-11-07 21:48:05,749 - INFO - None
+2025-11-07 21:48:05,750 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 21:48:05,751 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 21:48:05,752 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 21:48:05,753 - INFO - (1409, 1)
+2025-11-07 21:48:05,753 - INFO -       Contract
+185        0.0
+2715       0.0
+3825       2.0
+1807       0.0
+132        2.0
+...        ...
+6366       2.0
+315        1.0
+2439       1.0
+5002       2.0
+1161       0.0
+
+[1409 rows x 1 columns]
+2025-11-07 21:48:05,766 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 21:48:05,766 - INFO - Resulting shape: (1409, 26)
+2025-11-07 21:48:05,770 - INFO - None
+2025-11-07 21:48:05,771 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 21:48:05,771 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 22:38:55,559 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 22:38:55,562 - INFO - (5634, 1)
+2025-11-07 22:38:55,562 - INFO -       Contract
+2142       1.0
+1623       2.0
+6074       0.0
+1362       0.0
+6754       2.0
+...        ...
+3772       0.0
+5191       2.0
+5226       0.0
+5390       0.0
+860        1.0
+
+[5634 rows x 1 columns]
+2025-11-07 22:38:55,587 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 22:38:55,587 - INFO - Resulting shape: (5634, 26)
+2025-11-07 22:38:55,592 - INFO - None
+2025-11-07 22:38:55,593 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 22:38:55,594 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-07 22:38:55,596 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-07 22:38:55,598 - INFO - (1409, 1)
+2025-11-07 22:38:55,598 - INFO -       Contract
+185        0.0
+2715       0.0
+3825       2.0
+1807       0.0
+132        2.0
+...        ...
+6366       2.0
+315        1.0
+2439       1.0
+5002       2.0
+1161       0.0
+
+[1409 rows x 1 columns]
+2025-11-07 22:38:55,611 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-07 22:38:55,612 - INFO - Resulting shape: (1409, 26)
+2025-11-07 22:38:55,618 - INFO - None
+2025-11-07 22:38:55,618 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-07 22:38:55,619 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-08 11:19:33,755 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-08 11:19:33,758 - INFO - (5634, 1)
+2025-11-08 11:19:33,758 - INFO -       Contract
+2142       1.0
+1623       2.0
+6074       0.0
+1362       0.0
+6754       2.0
+...        ...
+3772       0.0
+5191       2.0
+5226       0.0
+5390       0.0
+860        1.0
+
+[5634 rows x 1 columns]
+2025-11-08 11:19:33,779 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-08 11:19:33,780 - INFO - Resulting shape: (5634, 26)
+2025-11-08 11:19:33,792 - INFO - None
+2025-11-08 11:19:33,793 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-08 11:19:33,794 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-08 11:19:33,796 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-08 11:19:33,797 - INFO - (1409, 1)
+2025-11-08 11:19:33,797 - INFO -       Contract
+185        0.0
+2715       0.0
+3825       2.0
+1807       0.0
+132        2.0
+...        ...
+6366       2.0
+315        1.0
+2439       1.0
+5002       2.0
+1161       0.0
+
+[1409 rows x 1 columns]
+2025-11-08 11:19:33,807 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-08 11:19:33,807 - INFO - Resulting shape: (1409, 26)
+2025-11-08 11:19:33,812 - INFO - None
+2025-11-08 11:19:33,813 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-08 11:19:33,814 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-08 11:20:49,150 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-08 11:20:49,151 - INFO - (5634, 1)
+2025-11-08 11:20:49,152 - INFO -       Contract
+2142       1.0
+1623       2.0
+6074       0.0
+1362       0.0
+6754       2.0
+...        ...
+3772       0.0
+5191       2.0
+5226       0.0
+5390       0.0
+860        1.0
+
+[5634 rows x 1 columns]
+2025-11-08 11:20:49,173 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-08 11:20:49,173 - INFO - Resulting shape: (5634, 26)
+2025-11-08 11:20:49,176 - INFO - None
+2025-11-08 11:20:49,178 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-08 11:20:49,178 - INFO - 2142     No
+1623     No
+6074    Yes
+1362    Yes
+6754     No
+       ... 
+3772    Yes
+5191     No
+5226     No
+5390    Yes
+860      No
+Name: Churn, Length: 5634, dtype: object
+2025-11-08 11:20:49,180 - INFO - Index(['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines',
+       'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+       'TechSupport', 'StreamingTV', 'StreamingMovies', 'Contract',
+       'PaperlessBilling', 'PaymentMethod', 'sim'],
+      dtype='object')
+2025-11-08 11:20:49,181 - INFO - (1409, 1)
+2025-11-08 11:20:49,181 - INFO -       Contract
+185        0.0
+2715       0.0
+3825       2.0
+1807       0.0
+132        2.0
+...        ...
+6366       2.0
+315        1.0
+2439       1.0
+5002       2.0
+1161       0.0
+
+[1409 rows x 1 columns]
+2025-11-08 11:20:49,194 - INFO - One-hot encoded columns: ['gender', 'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 'StreamingTV', 'StreamingMovies', 'PaperlessBilling', 'PaymentMethod']
+2025-11-08 11:20:49,194 - INFO - Resulting shape: (1409, 26)
+2025-11-08 11:20:49,197 - INFO - None
+2025-11-08 11:20:49,198 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object
+2025-11-08 11:20:49,198 - INFO - 185     Yes
+2715     No
+3825     No
+1807    Yes
+132      No
+       ... 
+6366     No
+315      No
+2439     No
+5002     No
+1161    Yes
+Name: Churn, Length: 1409, dtype: object

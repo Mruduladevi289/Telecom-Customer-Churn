@@ -1,0 +1,651 @@
+2025-11-07 22:03:45,307 - INFO - Issue at 42 : [Errno 2] No such file or directory: 'C:\\Mrudula\\PycharmProjects\\Telco_Churn_project\\output\\KNN.pkl'
+2025-11-07 22:08:41,403 - INFO - Issue at 42 : [Errno 2] No such file or directory: 'C:\\Mrudula\\PycharmProjects\\Telco_Churn_project\\output\\KNN.pkl'
+2025-11-07 22:09:49,683 - INFO - Issue at 42 : [Errno 2] No such file or directory: 'C:\\Mrudula\\PycharmProjects\\Telco_Churn_project\\output\\KNN.pkl'
+2025-11-07 22:13:22,197 - INFO - ------ KNN ------
+2025-11-07 22:13:22,197 - INFO - Accuracy: 0.5
+2025-11-07 22:13:22,198 - INFO - Confusion Matrix:
+[[5 4]
+ [6 5]]
+2025-11-07 22:13:22,202 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.45      0.56      0.50         9
+           1       0.56      0.45      0.50        11
+
+    accuracy                           0.50        20
+   macro avg       0.51      0.51      0.50        20
+weighted avg       0.51      0.50      0.50        20
+
+2025-11-07 22:13:22,204 - INFO - AUC Score (KNN): 0.4899
+2025-11-07 22:13:22,213 - INFO - ------ Naive Bayes ------
+2025-11-07 22:13:22,214 - INFO - Accuracy: 0.5
+2025-11-07 22:13:22,214 - INFO - Confusion Matrix:
+[[6 3]
+ [7 4]]
+2025-11-07 22:13:22,218 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.46      0.67      0.55         9
+           1       0.57      0.36      0.44        11
+
+    accuracy                           0.50        20
+   macro avg       0.52      0.52      0.49        20
+weighted avg       0.52      0.50      0.49        20
+
+2025-11-07 22:13:22,218 - INFO - AUC Score (Naive Bayes): 0.6061
+2025-11-07 22:13:22,223 - INFO - ------ Logistic Regression ------
+2025-11-07 22:13:22,224 - INFO - Accuracy: 0.6
+2025-11-07 22:13:22,224 - INFO - Confusion Matrix:
+[[8 1]
+ [7 4]]
+2025-11-07 22:13:22,228 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.53      0.89      0.67         9
+           1       0.80      0.36      0.50        11
+
+    accuracy                           0.60        20
+   macro avg       0.67      0.63      0.58        20
+weighted avg       0.68      0.60      0.57        20
+
+2025-11-07 22:13:22,228 - INFO - AUC Score (Logistic Regression): 0.6162
+2025-11-07 22:13:22,231 - INFO - ------ Decision Tree ------
+2025-11-07 22:13:22,231 - INFO - Accuracy: 0.25
+2025-11-07 22:13:22,232 - INFO - Confusion Matrix:
+[[ 4  5]
+ [10  1]]
+2025-11-07 22:13:22,235 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.29      0.44      0.35         9
+           1       0.17      0.09      0.12        11
+
+    accuracy                           0.25        20
+   macro avg       0.23      0.27      0.23        20
+weighted avg       0.22      0.25      0.22        20
+
+2025-11-07 22:13:22,235 - INFO - AUC Score (Decision Tree): 0.2677
+2025-11-07 22:13:22,322 - INFO - ------ Random Forest ------
+2025-11-07 22:13:22,322 - INFO - Accuracy: 0.3
+2025-11-07 22:13:22,322 - INFO - Confusion Matrix:
+[[ 5  4]
+ [10  1]]
+2025-11-07 22:13:22,326 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.33      0.56      0.42         9
+           1       0.20      0.09      0.12        11
+
+    accuracy                           0.30        20
+   macro avg       0.27      0.32      0.27        20
+weighted avg       0.26      0.30      0.26        20
+
+2025-11-07 22:13:22,328 - INFO - AUC Score (Random Forest): 0.3434
+2025-11-07 22:13:22,366 - INFO - ------ Xgboost ------
+2025-11-07 22:13:22,367 - INFO - Accuracy: 0.4
+2025-11-07 22:13:22,367 - INFO - Confusion Matrix:
+[[2 7]
+ [5 6]]
+2025-11-07 22:13:22,372 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.29      0.22      0.25         9
+           1       0.46      0.55      0.50        11
+
+    accuracy                           0.40        20
+   macro avg       0.37      0.38      0.38        20
+weighted avg       0.38      0.40      0.39        20
+
+2025-11-07 22:13:22,373 - INFO - AUC Score (Xgboost): 0.2626
+2025-11-07 22:13:22,376 - INFO - ------ SVM ------
+2025-11-07 22:13:22,376 - INFO - Accuracy: 0.45
+2025-11-07 22:13:22,377 - INFO - Confusion Matrix:
+[[6 3]
+ [8 3]]
+2025-11-07 22:13:22,381 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.43      0.67      0.52         9
+           1       0.50      0.27      0.35        11
+
+    accuracy                           0.45        20
+   macro avg       0.46      0.47      0.44        20
+weighted avg       0.47      0.45      0.43        20
+
+2025-11-07 22:13:22,382 - INFO - AUC Score (SVM): 0.4242
+2025-11-07 22:13:22,435 - INFO - ------ Gradient ------
+2025-11-07 22:13:22,436 - INFO - Accuracy: 0.4
+2025-11-07 22:13:22,436 - INFO - Confusion Matrix:
+[[4 5]
+ [7 4]]
+2025-11-07 22:13:22,439 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.36      0.44      0.40         9
+           1       0.44      0.36      0.40        11
+
+    accuracy                           0.40        20
+   macro avg       0.40      0.40      0.40        20
+weighted avg       0.41      0.40      0.40        20
+
+2025-11-07 22:13:22,440 - INFO - AUC Score (Gradient): 0.3434
+2025-11-07 22:13:28,539 - INFO - Best model selected: Logistic Regression with AUC=0.6162
+2025-11-07 22:38:57,673 - INFO - ------ KNN ------
+2025-11-07 22:38:57,674 - INFO - Accuracy: 0.6699787083037615
+2025-11-07 22:38:57,674 - INFO - Confusion Matrix:
+[[655 381]
+ [ 84 289]]
+2025-11-07 22:38:57,679 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.89      0.63      0.74      1036
+           1       0.43      0.77      0.55       373
+
+    accuracy                           0.67      1409
+   macro avg       0.66      0.70      0.65      1409
+weighted avg       0.77      0.67      0.69      1409
+
+2025-11-07 22:38:57,697 - INFO - AUC Score (KNN): 0.7709
+2025-11-07 22:38:57,710 - INFO - ------ Naive Bayes ------
+2025-11-07 22:38:57,711 - INFO - Accuracy: 0.6820440028388929
+2025-11-07 22:38:57,712 - INFO - Confusion Matrix:
+[[632 404]
+ [ 44 329]]
+2025-11-07 22:38:57,717 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      0.61      0.74      1036
+           1       0.45      0.88      0.59       373
+
+    accuracy                           0.68      1409
+   macro avg       0.69      0.75      0.67      1409
+weighted avg       0.81      0.68      0.70      1409
+
+2025-11-07 22:38:57,720 - INFO - AUC Score (Naive Bayes): 0.8394
+2025-11-07 22:38:58,301 - INFO - ------ Logistic Regression ------
+2025-11-07 22:38:58,301 - INFO - Accuracy: 0.7608232789212207
+2025-11-07 22:38:58,302 - INFO - Confusion Matrix:
+[[770 266]
+ [ 71 302]]
+2025-11-07 22:38:58,306 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.92      0.74      0.82      1036
+           1       0.53      0.81      0.64       373
+
+    accuracy                           0.76      1409
+   macro avg       0.72      0.78      0.73      1409
+weighted avg       0.81      0.76      0.77      1409
+
+2025-11-07 22:38:58,308 - INFO - AUC Score (Logistic Regression): 0.8569
+2025-11-07 22:38:58,371 - INFO - ------ Decision Tree ------
+2025-11-07 22:38:58,372 - INFO - Accuracy: 0.7352732434350603
+2025-11-07 22:38:58,372 - INFO - Confusion Matrix:
+[[840 196]
+ [177 196]]
+2025-11-07 22:38:58,377 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.83      0.81      0.82      1036
+           1       0.50      0.53      0.51       373
+
+    accuracy                           0.74      1409
+   macro avg       0.66      0.67      0.67      1409
+weighted avg       0.74      0.74      0.74      1409
+
+2025-11-07 22:38:58,378 - INFO - AUC Score (Decision Tree): 0.6692
+2025-11-07 22:38:59,471 - INFO - ------ Random Forest ------
+2025-11-07 22:38:59,471 - INFO - Accuracy: 0.794889992902768
+2025-11-07 22:38:59,472 - INFO - Confusion Matrix:
+[[910 126]
+ [163 210]]
+2025-11-07 22:38:59,477 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.85      0.88      0.86      1036
+           1       0.62      0.56      0.59       373
+
+    accuracy                           0.79      1409
+   macro avg       0.74      0.72      0.73      1409
+weighted avg       0.79      0.79      0.79      1409
+
+2025-11-07 22:38:59,501 - INFO - AUC Score (Random Forest): 0.8410
+2025-11-07 22:38:59,649 - INFO - ------ Xgboost ------
+2025-11-07 22:38:59,649 - INFO - Accuracy: 0.7934705464868701
+2025-11-07 22:38:59,650 - INFO - Confusion Matrix:
+[[900 136]
+ [155 218]]
+2025-11-07 22:38:59,656 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.85      0.87      0.86      1036
+           1       0.62      0.58      0.60       373
+
+    accuracy                           0.79      1409
+   macro avg       0.73      0.73      0.73      1409
+weighted avg       0.79      0.79      0.79      1409
+
+2025-11-07 22:38:59,659 - INFO - AUC Score (Xgboost): 0.8332
+2025-11-07 22:39:03,081 - INFO - ------ SVM ------
+2025-11-07 22:39:03,082 - INFO - Accuracy: 0.6089425124201562
+2025-11-07 22:39:03,083 - INFO - Confusion Matrix:
+[[545 491]
+ [ 60 313]]
+2025-11-07 22:39:03,088 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.90      0.53      0.66      1036
+           1       0.39      0.84      0.53       373
+
+    accuracy                           0.61      1409
+   macro avg       0.65      0.68      0.60      1409
+weighted avg       0.77      0.61      0.63      1409
+
+2025-11-07 22:39:03,921 - INFO - AUC Score (SVM): 0.7642
+2025-11-07 22:39:05,488 - INFO - ------ Gradient ------
+2025-11-07 22:39:05,489 - INFO - Accuracy: 0.8105039034776437
+2025-11-07 22:39:05,489 - INFO - Confusion Matrix:
+[[884 152]
+ [115 258]]
+2025-11-07 22:39:05,493 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.88      0.85      0.87      1036
+           1       0.63      0.69      0.66       373
+
+    accuracy                           0.81      1409
+   macro avg       0.76      0.77      0.76      1409
+weighted avg       0.82      0.81      0.81      1409
+
+2025-11-07 22:39:05,498 - INFO - AUC Score (Gradient): 0.8582
+2025-11-07 22:39:07,925 - INFO - Best model selected: Gradient with AUC=0.8582
+2025-11-08 11:14:15,118 - INFO - ------ KNN ------
+2025-11-08 11:14:15,119 - INFO - Accuracy: 0.6
+2025-11-08 11:14:15,120 - INFO - Confusion Matrix:
+[[5 2]
+ [6 7]]
+2025-11-08 11:14:15,124 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.45      0.71      0.56         7
+           1       0.78      0.54      0.64        13
+
+    accuracy                           0.60        20
+   macro avg       0.62      0.63      0.60        20
+weighted avg       0.66      0.60      0.61        20
+
+2025-11-08 11:14:15,125 - INFO - AUC Score (KNN): 0.5879
+2025-11-08 11:14:15,133 - INFO - ------ Naive Bayes ------
+2025-11-08 11:14:15,134 - INFO - Accuracy: 0.5
+2025-11-08 11:14:15,134 - INFO - Confusion Matrix:
+[[4 3]
+ [7 6]]
+2025-11-08 11:14:15,137 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.36      0.57      0.44         7
+           1       0.67      0.46      0.55        13
+
+    accuracy                           0.50        20
+   macro avg       0.52      0.52      0.49        20
+weighted avg       0.56      0.50      0.51        20
+
+2025-11-08 11:14:15,138 - INFO - AUC Score (Naive Bayes): 0.5495
+2025-11-08 11:14:15,143 - INFO - ------ Logistic Regression ------
+2025-11-08 11:14:15,144 - INFO - Accuracy: 0.5
+2025-11-08 11:14:15,144 - INFO - Confusion Matrix:
+[[3 4]
+ [6 7]]
+2025-11-08 11:14:15,148 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.33      0.43      0.38         7
+           1       0.64      0.54      0.58        13
+
+    accuracy                           0.50        20
+   macro avg       0.48      0.48      0.48        20
+weighted avg       0.53      0.50      0.51        20
+
+2025-11-08 11:14:15,148 - INFO - AUC Score (Logistic Regression): 0.5714
+2025-11-08 11:14:15,152 - INFO - ------ Decision Tree ------
+2025-11-08 11:14:15,153 - INFO - Accuracy: 0.4
+2025-11-08 11:14:15,153 - INFO - Confusion Matrix:
+[[2 5]
+ [7 6]]
+2025-11-08 11:14:15,156 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.22      0.29      0.25         7
+           1       0.55      0.46      0.50        13
+
+    accuracy                           0.40        20
+   macro avg       0.38      0.37      0.38        20
+weighted avg       0.43      0.40      0.41        20
+
+2025-11-08 11:14:15,157 - INFO - AUC Score (Decision Tree): 0.3736
+2025-11-08 11:14:15,239 - INFO - ------ Random Forest ------
+2025-11-08 11:14:15,240 - INFO - Accuracy: 0.5
+2025-11-08 11:14:15,240 - INFO - Confusion Matrix:
+[[5 2]
+ [8 5]]
+2025-11-08 11:14:15,244 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.38      0.71      0.50         7
+           1       0.71      0.38      0.50        13
+
+    accuracy                           0.50        20
+   macro avg       0.55      0.55      0.50        20
+weighted avg       0.60      0.50      0.50        20
+
+2025-11-08 11:14:15,247 - INFO - AUC Score (Random Forest): 0.4615
+2025-11-08 11:14:15,291 - INFO - ------ Xgboost ------
+2025-11-08 11:14:15,292 - INFO - Accuracy: 0.45
+2025-11-08 11:14:15,293 - INFO - Confusion Matrix:
+[[3 4]
+ [7 6]]
+2025-11-08 11:14:15,297 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.30      0.43      0.35         7
+           1       0.60      0.46      0.52        13
+
+    accuracy                           0.45        20
+   macro avg       0.45      0.45      0.44        20
+weighted avg       0.49      0.45      0.46        20
+
+2025-11-08 11:14:15,298 - INFO - AUC Score (Xgboost): 0.4286
+2025-11-08 11:14:15,300 - INFO - ------ SVM ------
+2025-11-08 11:14:15,301 - INFO - Accuracy: 0.5
+2025-11-08 11:14:15,304 - INFO - Confusion Matrix:
+[[3 4]
+ [6 7]]
+2025-11-08 11:14:15,308 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.33      0.43      0.38         7
+           1       0.64      0.54      0.58        13
+
+    accuracy                           0.50        20
+   macro avg       0.48      0.48      0.48        20
+weighted avg       0.53      0.50      0.51        20
+
+2025-11-08 11:14:15,309 - INFO - AUC Score (SVM): 0.4725
+2025-11-08 11:14:15,361 - INFO - ------ Gradient ------
+2025-11-08 11:14:15,361 - INFO - Accuracy: 0.5
+2025-11-08 11:14:15,362 - INFO - Confusion Matrix:
+[[1 6]
+ [4 9]]
+2025-11-08 11:14:15,365 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.20      0.14      0.17         7
+           1       0.60      0.69      0.64        13
+
+    accuracy                           0.50        20
+   macro avg       0.40      0.42      0.40        20
+weighted avg       0.46      0.50      0.48        20
+
+2025-11-08 11:14:15,366 - INFO - AUC Score (Gradient): 0.6044
+2025-11-08 11:14:19,017 - INFO - Best model selected: Gradient with AUC=0.6044
+2025-11-08 11:14:19,018 - INFO - Issue at 81 : name 'output_dir' is not defined
+2025-11-08 11:19:36,349 - INFO - ------ KNN ------
+2025-11-08 11:19:36,350 - INFO - Accuracy: 0.6699787083037615
+2025-11-08 11:19:36,352 - INFO - Confusion Matrix:
+[[655 381]
+ [ 84 289]]
+2025-11-08 11:19:36,360 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.89      0.63      0.74      1036
+           1       0.43      0.77      0.55       373
+
+    accuracy                           0.67      1409
+   macro avg       0.66      0.70      0.65      1409
+weighted avg       0.77      0.67      0.69      1409
+
+2025-11-08 11:19:36,382 - INFO - AUC Score (KNN): 0.7709
+2025-11-08 11:19:36,399 - INFO - ------ Naive Bayes ------
+2025-11-08 11:19:36,400 - INFO - Accuracy: 0.6820440028388929
+2025-11-08 11:19:36,401 - INFO - Confusion Matrix:
+[[632 404]
+ [ 44 329]]
+2025-11-08 11:19:36,410 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      0.61      0.74      1036
+           1       0.45      0.88      0.59       373
+
+    accuracy                           0.68      1409
+   macro avg       0.69      0.75      0.67      1409
+weighted avg       0.81      0.68      0.70      1409
+
+2025-11-08 11:19:36,413 - INFO - AUC Score (Naive Bayes): 0.8394
+2025-11-08 11:19:37,298 - INFO - ------ Logistic Regression ------
+2025-11-08 11:19:37,299 - INFO - Accuracy: 0.7608232789212207
+2025-11-08 11:19:37,299 - INFO - Confusion Matrix:
+[[770 266]
+ [ 71 302]]
+2025-11-08 11:19:37,304 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.92      0.74      0.82      1036
+           1       0.53      0.81      0.64       373
+
+    accuracy                           0.76      1409
+   macro avg       0.72      0.78      0.73      1409
+weighted avg       0.81      0.76      0.77      1409
+
+2025-11-08 11:19:37,305 - INFO - AUC Score (Logistic Regression): 0.8569
+2025-11-08 11:19:37,375 - INFO - ------ Decision Tree ------
+2025-11-08 11:19:37,376 - INFO - Accuracy: 0.7374024130589071
+2025-11-08 11:19:37,376 - INFO - Confusion Matrix:
+[[837 199]
+ [171 202]]
+2025-11-08 11:19:37,381 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.83      0.81      0.82      1036
+           1       0.50      0.54      0.52       373
+
+    accuracy                           0.74      1409
+   macro avg       0.67      0.67      0.67      1409
+weighted avg       0.74      0.74      0.74      1409
+
+2025-11-08 11:19:37,383 - INFO - AUC Score (Decision Tree): 0.6758
+2025-11-08 11:19:38,520 - INFO - ------ Random Forest ------
+2025-11-08 11:19:38,520 - INFO - Accuracy: 0.794889992902768
+2025-11-08 11:19:38,521 - INFO - Confusion Matrix:
+[[910 126]
+ [163 210]]
+2025-11-08 11:19:38,526 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.85      0.88      0.86      1036
+           1       0.62      0.56      0.59       373
+
+    accuracy                           0.79      1409
+   macro avg       0.74      0.72      0.73      1409
+weighted avg       0.79      0.79      0.79      1409
+
+2025-11-08 11:19:38,550 - INFO - AUC Score (Random Forest): 0.8410
+2025-11-08 11:19:38,832 - INFO - ------ Xgboost ------
+2025-11-08 11:19:38,833 - INFO - Accuracy: 0.7934705464868701
+2025-11-08 11:19:38,834 - INFO - Confusion Matrix:
+[[900 136]
+ [155 218]]
+2025-11-08 11:19:38,839 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.85      0.87      0.86      1036
+           1       0.62      0.58      0.60       373
+
+    accuracy                           0.79      1409
+   macro avg       0.73      0.73      0.73      1409
+weighted avg       0.79      0.79      0.79      1409
+
+2025-11-08 11:19:38,842 - INFO - AUC Score (Xgboost): 0.8332
+2025-11-08 11:19:42,170 - INFO - ------ SVM ------
+2025-11-08 11:19:42,170 - INFO - Accuracy: 0.6089425124201562
+2025-11-08 11:19:42,171 - INFO - Confusion Matrix:
+[[545 491]
+ [ 60 313]]
+2025-11-08 11:19:42,176 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.90      0.53      0.66      1036
+           1       0.39      0.84      0.53       373
+
+    accuracy                           0.61      1409
+   macro avg       0.65      0.68      0.60      1409
+weighted avg       0.77      0.61      0.63      1409
+
+2025-11-08 11:19:42,963 - INFO - AUC Score (SVM): 0.7642
+2025-11-08 11:19:44,524 - INFO - ------ Gradient ------
+2025-11-08 11:19:44,525 - INFO - Accuracy: 0.8105039034776437
+2025-11-08 11:19:44,526 - INFO - Confusion Matrix:
+[[884 152]
+ [115 258]]
+2025-11-08 11:19:44,530 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.88      0.85      0.87      1036
+           1       0.63      0.69      0.66       373
+
+    accuracy                           0.81      1409
+   macro avg       0.76      0.77      0.76      1409
+weighted avg       0.82      0.81      0.81      1409
+
+2025-11-08 11:19:44,534 - INFO - AUC Score (Gradient): 0.8582
+2025-11-08 11:19:46,835 - INFO - Best model selected: Gradient with AUC=0.8582
+2025-11-08 11:19:46,835 - INFO - Issue at 81 : name 'output_dir' is not defined
+2025-11-08 11:20:50,965 - INFO - ------ KNN ------
+2025-11-08 11:20:50,965 - INFO - Accuracy: 0.6699787083037615
+2025-11-08 11:20:50,966 - INFO - Confusion Matrix:
+[[655 381]
+ [ 84 289]]
+2025-11-08 11:20:50,972 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.89      0.63      0.74      1036
+           1       0.43      0.77      0.55       373
+
+    accuracy                           0.67      1409
+   macro avg       0.66      0.70      0.65      1409
+weighted avg       0.77      0.67      0.69      1409
+
+2025-11-08 11:20:50,991 - INFO - AUC Score (KNN): 0.7709
+2025-11-08 11:20:51,005 - INFO - ------ Naive Bayes ------
+2025-11-08 11:20:51,006 - INFO - Accuracy: 0.6820440028388929
+2025-11-08 11:20:51,006 - INFO - Confusion Matrix:
+[[632 404]
+ [ 44 329]]
+2025-11-08 11:20:51,012 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      0.61      0.74      1036
+           1       0.45      0.88      0.59       373
+
+    accuracy                           0.68      1409
+   macro avg       0.69      0.75      0.67      1409
+weighted avg       0.81      0.68      0.70      1409
+
+2025-11-08 11:20:51,015 - INFO - AUC Score (Naive Bayes): 0.8394
+2025-11-08 11:20:51,619 - INFO - ------ Logistic Regression ------
+2025-11-08 11:20:51,620 - INFO - Accuracy: 0.7608232789212207
+2025-11-08 11:20:51,621 - INFO - Confusion Matrix:
+[[770 266]
+ [ 71 302]]
+2025-11-08 11:20:51,625 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.92      0.74      0.82      1036
+           1       0.53      0.81      0.64       373
+
+    accuracy                           0.76      1409
+   macro avg       0.72      0.78      0.73      1409
+weighted avg       0.81      0.76      0.77      1409
+
+2025-11-08 11:20:51,626 - INFO - AUC Score (Logistic Regression): 0.8569
+2025-11-08 11:20:51,691 - INFO - ------ Decision Tree ------
+2025-11-08 11:20:51,691 - INFO - Accuracy: 0.7345635202271115
+2025-11-08 11:20:51,692 - INFO - Confusion Matrix:
+[[839 197]
+ [177 196]]
+2025-11-08 11:20:51,697 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.83      0.81      0.82      1036
+           1       0.50      0.53      0.51       373
+
+    accuracy                           0.73      1409
+   macro avg       0.66      0.67      0.66      1409
+weighted avg       0.74      0.73      0.74      1409
+
+2025-11-08 11:20:51,698 - INFO - AUC Score (Decision Tree): 0.6696
+2025-11-08 11:20:52,829 - INFO - ------ Random Forest ------
+2025-11-08 11:20:52,830 - INFO - Accuracy: 0.794889992902768
+2025-11-08 11:20:52,830 - INFO - Confusion Matrix:
+[[910 126]
+ [163 210]]
+2025-11-08 11:20:52,835 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.85      0.88      0.86      1036
+           1       0.62      0.56      0.59       373
+
+    accuracy                           0.79      1409
+   macro avg       0.74      0.72      0.73      1409
+weighted avg       0.79      0.79      0.79      1409
+
+2025-11-08 11:20:52,859 - INFO - AUC Score (Random Forest): 0.8410
+2025-11-08 11:20:53,002 - INFO - ------ Xgboost ------
+2025-11-08 11:20:53,003 - INFO - Accuracy: 0.7934705464868701
+2025-11-08 11:20:53,003 - INFO - Confusion Matrix:
+[[900 136]
+ [155 218]]
+2025-11-08 11:20:53,009 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.85      0.87      0.86      1036
+           1       0.62      0.58      0.60       373
+
+    accuracy                           0.79      1409
+   macro avg       0.73      0.73      0.73      1409
+weighted avg       0.79      0.79      0.79      1409
+
+2025-11-08 11:20:53,012 - INFO - AUC Score (Xgboost): 0.8332
+2025-11-08 11:20:56,246 - INFO - ------ SVM ------
+2025-11-08 11:20:56,247 - INFO - Accuracy: 0.6089425124201562
+2025-11-08 11:20:56,247 - INFO - Confusion Matrix:
+[[545 491]
+ [ 60 313]]
+2025-11-08 11:20:56,252 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.90      0.53      0.66      1036
+           1       0.39      0.84      0.53       373
+
+    accuracy                           0.61      1409
+   macro avg       0.65      0.68      0.60      1409
+weighted avg       0.77      0.61      0.63      1409
+
+2025-11-08 11:20:57,059 - INFO - AUC Score (SVM): 0.7642
+2025-11-08 11:20:58,659 - INFO - ------ Gradient ------
+2025-11-08 11:20:58,660 - INFO - Accuracy: 0.8105039034776437
+2025-11-08 11:20:58,660 - INFO - Confusion Matrix:
+[[884 152]
+ [115 258]]
+2025-11-08 11:20:58,664 - INFO - Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.88      0.85      0.87      1036
+           1       0.63      0.69      0.66       373
+
+    accuracy                           0.81      1409
+   macro avg       0.76      0.77      0.76      1409
+weighted avg       0.82      0.81      0.81      1409
+
+2025-11-08 11:20:58,669 - INFO - AUC Score (Gradient): 0.8581
+2025-11-08 11:21:02,807 - INFO - Best model selected: Gradient with AUC=0.8581
+2025-11-08 11:21:02,807 - INFO - Issue at 81 : name 'output_dir' is not defined

@@ -1,0 +1,279 @@
+2025-11-07 19:03:25,592 - INFO - (7043, 23)
+2025-11-07 19:03:25,592 - INFO - Started
+2025-11-07 19:03:25,595 - ERROR - <class 'ValueError'> at line 21: Input columns ['SeniorCitizen'] have low variation for method 'iqr'. Try other capping methods or drop these columns.
+2025-11-07 19:03:25,595 - INFO - Befor checking the shape:(7043, 23)
+2025-11-07 19:03:25,595 - INFO - IsolationForest with capping has started......
+2025-11-07 19:03:25,821 - INFO - After checking the shape:(7043, 23)
+2025-11-07 19:03:25,821 - INFO - IsolationForest capping completed successfully.
+2025-11-07 19:03:25,824 - ERROR - Error in IsolationForest: unsupported operand type(s) for -: 'str' and 'str'
+2025-11-07 19:08:31,135 - INFO - Starting Winsorization: (7043, 23)
+2025-11-07 19:08:31,139 - WARNING - Skipping low-variance columns: ['SeniorCitizen']
+2025-11-07 19:08:31,145 - INFO - Done
+2025-11-07 19:08:31,145 - INFO -    tenure  MonthlyCharges  YearStayed
+0       1           29.85        2015
+1      34           56.95        2017
+2       2           53.85        2015
+3      45           42.30        2018
+4       2           70.70        2015
+2025-11-07 19:08:31,149 - INFO - Befor checking the shape:(7043, 23)
+2025-11-07 19:08:31,149 - INFO - IsolationForest with capping has started......
+2025-11-07 19:08:31,391 - INFO - After checking the shape:(7043, 23)
+2025-11-07 19:08:31,391 - INFO - IsolationForest capping completed successfully.
+2025-11-07 19:08:31,394 - ERROR - Error in IsolationForest: unsupported operand type(s) for -: 'str' and 'str'
+2025-11-07 19:13:54,051 - INFO - Starting Winsorization: (7043, 23)
+2025-11-07 19:13:54,052 - WARNING - Skipping low-variance columns: ['SeniorCitizen']
+2025-11-07 19:13:54,057 - INFO - Done
+2025-11-07 19:13:54,057 - INFO -    tenure  MonthlyCharges  YearStayed
+0       1           29.85        2015
+1      34           56.95        2017
+2       2           53.85        2015
+3      45           42.30        2018
+4       2           70.70        2015
+2025-11-07 19:13:54,061 - INFO - Before checking the shape:(7043, 23)
+2025-11-07 19:13:54,061 - INFO - IsolationForest with capping has started......
+2025-11-07 19:13:54,061 - ERROR - Error in IsolationForest: 'Outlier'
+2025-11-07 19:13:54,064 - ERROR - Error in IsolationForest: unsupported operand type(s) for -: 'str' and 'str'
+2025-11-07 19:16:44,377 - INFO - Starting Winsorization: (7043, 23)
+2025-11-07 19:16:44,378 - WARNING - Skipping low-variance columns: ['SeniorCitizen']
+2025-11-07 19:16:44,383 - INFO - Done
+2025-11-07 19:16:44,384 - INFO -    tenure  MonthlyCharges  YearStayed
+0       1           29.85        2015
+1      34           56.95        2017
+2       2           53.85        2015
+3      45           42.30        2018
+4       2           70.70        2015
+2025-11-07 19:16:44,387 - INFO - Before checking the shape: (7043, 23)
+2025-11-07 19:16:44,387 - INFO - IsolationForest with capping has started...
+2025-11-07 19:16:44,387 - INFO - Selected numeric columns: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed']
+2025-11-07 19:16:44,544 - INFO - IsolationForest fitting complete.
+2025-11-07 19:16:44,549 - INFO - After checking the shape: (7043, 23)
+2025-11-07 19:16:44,549 - INFO - IsolationForest capping completed successfully.
+2025-11-07 19:16:44,551 - ERROR - Error in IsolationForest: unsupported operand type(s) for -: 'str' and 'str'
+2025-11-07 19:21:44,743 - ERROR - <class 'AttributeError'> at line 18: 'str' object has no attribute 'shape'
+2025-11-07 19:21:44,744 - ERROR - <class 'AttributeError'> at line 18: 'str' object has no attribute 'shape'
+2025-11-07 19:25:41,237 - ERROR - <class 'AttributeError'> at line 18: 'str' object has no attribute 'shape'
+2025-11-07 19:25:41,237 - ERROR - <class 'AttributeError'> at line 18: 'str' object has no attribute 'shape'
+2025-11-07 19:31:33,235 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 19:31:33,240 - INFO - Done
+2025-11-07 19:31:33,241 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 19:31:33,243 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 19:31:33,248 - INFO - Done
+2025-11-07 19:31:33,248 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-07 19:51:07,621 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 19:51:07,627 - INFO - Done
+2025-11-07 19:51:07,627 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 19:51:07,630 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 19:51:07,634 - INFO - Done
+2025-11-07 19:51:07,634 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-07 19:53:11,047 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 19:53:11,051 - INFO - Done
+2025-11-07 19:53:11,052 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 19:53:11,054 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 19:53:11,058 - INFO - Done
+2025-11-07 19:53:11,058 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-07 19:55:19,326 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 19:55:19,332 - INFO - Done
+2025-11-07 19:55:19,332 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 19:55:19,334 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 19:55:19,338 - INFO - Done
+2025-11-07 19:55:19,338 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-07 20:01:24,912 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 20:01:24,916 - INFO - Done
+2025-11-07 20:01:24,916 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 20:01:24,918 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 20:01:24,922 - INFO - Done
+2025-11-07 20:01:24,922 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-07 20:09:30,654 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 20:09:30,660 - INFO - Done
+2025-11-07 20:09:30,660 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 20:09:30,662 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 20:09:30,666 - INFO - Done
+2025-11-07 20:09:30,666 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-07 21:32:41,426 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 21:32:41,498 - INFO - Done
+2025-11-07 21:32:41,498 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 21:32:41,506 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 21:32:41,517 - INFO - Done
+2025-11-07 21:32:41,517 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-07 21:37:11,366 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 21:37:11,373 - INFO - Done
+2025-11-07 21:37:11,373 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 21:37:11,376 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 21:37:11,384 - INFO - Done
+2025-11-07 21:37:11,384 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-07 21:40:18,082 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 21:40:18,087 - INFO - Done
+2025-11-07 21:40:18,088 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 21:40:18,090 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 21:40:18,095 - INFO - Done
+2025-11-07 21:40:18,095 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-07 21:44:34,966 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 21:44:34,971 - INFO - Done
+2025-11-07 21:44:34,972 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 21:44:34,974 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 21:44:34,979 - INFO - Done
+2025-11-07 21:44:34,979 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-07 21:48:05,700 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 21:48:05,705 - INFO - Done
+2025-11-07 21:48:05,705 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 21:48:05,708 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 21:48:05,713 - INFO - Done
+2025-11-07 21:48:05,713 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-07 22:38:55,532 - INFO - Starting Winsorization: (5634, 2)
+2025-11-07 22:38:55,537 - INFO - Done
+2025-11-07 22:38:55,538 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-07 22:38:55,540 - INFO - Starting Winsorization: (1409, 2)
+2025-11-07 22:38:55,549 - INFO - Done
+2025-11-07 22:38:55,549 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-08 11:19:33,726 - INFO - Starting Winsorization: (5634, 2)
+2025-11-08 11:19:33,738 - INFO - Done
+2025-11-08 11:19:33,738 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-08 11:19:33,741 - INFO - Starting Winsorization: (1409, 2)
+2025-11-08 11:19:33,748 - INFO - Done
+2025-11-08 11:19:33,748 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886
+2025-11-08 11:20:49,131 - INFO - Starting Winsorization: (5634, 2)
+2025-11-08 11:20:49,136 - INFO - Done
+2025-11-08 11:20:49,136 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+2142          -0.147316        -0.038911
+1623           0.995273         1.027297
+6074          -0.963839        -2.013875
+1362          -0.018820        -0.896799
+6754          -0.184216        -1.521194
+2025-11-08 11:20:49,139 - INFO - Starting Winsorization: (1409, 2)
+2025-11-08 11:20:49,143 - INFO - Done
+2025-11-08 11:20:49,144 - INFO -       MonthlyCharges_qt  TotalCharges_qt
+185           -0.848075        -1.883744
+2715          -0.783330        -0.207805
+3825          -2.119668        -0.180580
+1807           0.231828        -1.309557
+132           -0.419741         0.547886

@@ -1,0 +1,650 @@
+2025-11-07 21:27:08,829 - INFO - Before shape:(4930, 4)
+2025-11-07 21:27:08,837 - INFO - Chi score data frame :
+          Features     Chi_score      p values
+1          tenure  10831.807545  0.000000e+00
+2  MonthlyCharges   2452.756069  0.000000e+00
+0   SeniorCitizen     94.876137  2.026784e-22
+3      YearStayed      1.004874  3.161340e-01
+2025-11-07 21:27:08,838 - INFO - Removed columns: ['YearStayed']
+2025-11-07 21:27:08,838 - INFO - After shape:(4930, 3)
+2025-11-07 21:27:08,838 - INFO - Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed'], dtype='object')
+2025-11-07 21:27:08,840 - INFO -          features       Anova       p_values
+1          tenure  665.316547  1.001056e-137
+3      YearStayed  610.563562  3.497416e-127
+2  MonthlyCharges  181.334206   1.285591e-40
+0   SeniorCitizen  115.583507   1.156115e-26
+2025-11-07 21:27:08,916 - INFO - Columns remove are: []
+2025-11-07 21:31:02,754 - INFO - Before shape:(4930, 4)
+2025-11-07 21:31:02,762 - INFO - Chi score data frame :
+          Features     Chi_score      p values
+1          tenure  10831.807545  0.000000e+00
+2  MonthlyCharges   2452.756069  0.000000e+00
+0   SeniorCitizen     94.876137  2.026784e-22
+3      YearStayed      1.004874  3.161340e-01
+2025-11-07 21:31:02,763 - INFO - Removed columns: ['YearStayed']
+2025-11-07 21:31:02,763 - INFO - After shape:(4930, 3)
+2025-11-07 21:31:02,763 - INFO - Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed'], dtype='object')
+2025-11-07 21:31:02,765 - INFO -          features       Anova       p_values
+1          tenure  665.316547  1.001056e-137
+3      YearStayed  610.563562  3.497416e-127
+2  MonthlyCharges  181.334206   1.285591e-40
+0   SeniorCitizen  115.583507   1.156115e-26
+2025-11-07 21:31:02,768 - INFO - Columns remove are: []
+2025-11-07 21:31:02,826 - INFO -          features     Score
+0   SeniorCitizen  0.017805
+1          tenure  0.065346
+2  MonthlyCharges  0.043271
+3      YearStayed  0.067990
+2025-11-07 21:31:02,828 - INFO - Constant filter Constant method is applied....
+2025-11-07 21:31:02,828 - INFO -       SeniorCitizen  tenure  MonthlyCharges  YearStayed
+1695              0      54           70.70        2019
+1095              0       1           80.55        2015
+3889              0      13           19.30        2016
+3667              1      24           96.55        2016
+2902              1       6           74.10        2015
+...             ...     ...             ...         ...
+3772              0       1           95.00        2015
+5191              0      23           91.10        2016
+5226              0      12           21.15        2015
+5390              1      12           99.45        2015
+860               0      26           19.80        2017
+
+[4930 rows x 4 columns]
+2025-11-07 21:31:02,832 - INFO - (4930, 4)
+2025-11-07 21:31:02,833 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-07 21:31:02,833 - INFO - Columns after droping are : Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed'], dtype='object')
+2025-11-07 21:31:02,833 - INFO - Constant filter Quasi Constant method is applied....
+2025-11-07 21:31:02,834 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-07 21:31:02,835 - INFO - Columns after droping are : Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed'], dtype='object')
+2025-11-07 21:31:02,836 - INFO - T=-10.751, P=0.00000
+2025-11-07 21:31:02,837 - INFO - T=25.794, P=0.00000
+2025-11-07 21:31:02,839 - INFO - T=-13.466, P=0.00000
+2025-11-07 21:31:02,840 - INFO - T=24.710, P=0.00000
+2025-11-07 21:31:02,840 - INFO - Selected Features: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed']
+2025-11-07 21:31:02,841 - INFO - SeniorCitizen----->0.15138342457170542
+2025-11-07 21:31:02,842 - INFO - tenure----->-0.344889095359082
+2025-11-07 21:31:02,842 - INFO - MonthlyCharges----->0.18838994184960772
+2025-11-07 21:31:02,842 - INFO - YearStayed----->-0.3320220059134729
+2025-11-07 21:31:02,842 - INFO - ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed']
+2025-11-07 21:40:18,186 - INFO - Before shape:(5634, 27)
+2025-11-07 21:40:18,195 - INFO - Chi score data frame :
+                                  Features   Chi_score       p values
+0                                Contract  873.211647  6.537090e-192
+24         PaymentMethod_Electronic check  328.970764   1.610488e-73
+8             InternetService_Fiber optic  286.338882   3.121031e-64
+10     OnlineSecurity_No internet service  222.180842   3.024801e-50
+18        StreamingTV_No internet service  222.180842   3.024801e-50
+16        TechSupport_No internet service  222.180842   3.024801e-50
+20    StreamingMovies_No internet service  222.180842   3.024801e-50
+14   DeviceProtection_No internet service  222.180842   3.024801e-50
+9                      InternetService_No  222.180842   3.024801e-50
+12       OnlineBackup_No internet service  222.180842   3.024801e-50
+11                     OnlineSecurity_Yes  119.252526   9.221060e-28
+17                        TechSupport_Yes  106.046669   7.201899e-25
+4                          Dependents_Yes  104.146764   1.878713e-24
+26                          SeniorCitizen  102.275240   4.831939e-24
+22                   PaperlessBilling_Yes   84.520367   3.802772e-20
+23  PaymentMethod_Credit card (automatic)   80.516452   2.882947e-19
+3                             Partner_Yes   58.775844   1.766973e-14
+25             PaymentMethod_Mailed check   37.176717   1.078943e-09
+13                       OnlineBackup_Yes   24.277148   8.342293e-07
+15                   DeviceProtection_Yes   14.833141   1.174533e-04
+21                    StreamingMovies_Yes   14.429373   1.455148e-04
+19                        StreamingTV_Yes   12.486572   4.098877e-04
+7                       MultipleLines_Yes    4.240435   3.947206e-02
+1                                     sim    1.267501   2.602359e-01
+6          MultipleLines_No phone service    0.401322   5.264072e-01
+2                             gender_Male    0.377925   5.387158e-01
+5                        PhoneService_Yes    0.043591   8.346163e-01
+2025-11-07 21:40:18,197 - INFO - Removed columns: ['MultipleLines_No phone service', 'gender_Male', 'PhoneService_Yes']
+2025-11-07 21:40:18,197 - INFO - After shape:(5634, 24)
+2025-11-07 21:44:35,062 - INFO - Before shape:(5634, 27)
+2025-11-07 21:44:35,072 - INFO - Chi score data frame :
+                                  Features   Chi_score       p values
+0                                Contract  873.211647  6.537090e-192
+24         PaymentMethod_Electronic check  328.970764   1.610488e-73
+8             InternetService_Fiber optic  286.338882   3.121031e-64
+10     OnlineSecurity_No internet service  222.180842   3.024801e-50
+18        StreamingTV_No internet service  222.180842   3.024801e-50
+16        TechSupport_No internet service  222.180842   3.024801e-50
+20    StreamingMovies_No internet service  222.180842   3.024801e-50
+14   DeviceProtection_No internet service  222.180842   3.024801e-50
+9                      InternetService_No  222.180842   3.024801e-50
+12       OnlineBackup_No internet service  222.180842   3.024801e-50
+11                     OnlineSecurity_Yes  119.252526   9.221060e-28
+17                        TechSupport_Yes  106.046669   7.201899e-25
+4                          Dependents_Yes  104.146764   1.878713e-24
+26                          SeniorCitizen  102.275240   4.831939e-24
+22                   PaperlessBilling_Yes   84.520367   3.802772e-20
+23  PaymentMethod_Credit card (automatic)   80.516452   2.882947e-19
+3                             Partner_Yes   58.775844   1.766973e-14
+25             PaymentMethod_Mailed check   37.176717   1.078943e-09
+13                       OnlineBackup_Yes   24.277148   8.342293e-07
+15                   DeviceProtection_Yes   14.833141   1.174533e-04
+21                    StreamingMovies_Yes   14.429373   1.455148e-04
+19                        StreamingTV_Yes   12.486572   4.098877e-04
+7                       MultipleLines_Yes    4.240435   3.947206e-02
+1                                     sim    1.267501   2.602359e-01
+6          MultipleLines_No phone service    0.401322   5.264072e-01
+2                             gender_Male    0.377925   5.387158e-01
+5                        PhoneService_Yes    0.043591   8.346163e-01
+2025-11-07 21:44:35,073 - INFO - Removed columns: ['MultipleLines_No phone service', 'gender_Male', 'PhoneService_Yes']
+2025-11-07 21:44:35,073 - INFO - After shape:(5634, 24)
+2025-11-07 21:44:35,103 - INFO - Constant filter Constant method is applied....
+2025-11-07 21:44:35,103 - INFO -       Contract  sim  Partner_Yes  Dependents_Yes  ...  PaymentMethod_Credit card (automatic)  PaymentMethod_Electronic check  PaymentMethod_Mailed check  SeniorCitizen
+2142       1.0    2          0.0             1.0  ...                                    0.0                             0.0                         1.0              0
+1623       2.0    1          0.0             0.0  ...                                    0.0                             0.0                         0.0              0
+6074       0.0    0          1.0             0.0  ...                                    0.0                             1.0                         0.0              0
+1362       0.0    1          0.0             0.0  ...                                    0.0                             1.0                         0.0              0
+6754       2.0    2          0.0             1.0  ...                                    0.0                             0.0                         0.0              0
+...        ...  ...          ...             ...  ...                                    ...                             ...                         ...            ...
+3772       0.0    3          1.0             0.0  ...                                    0.0                             1.0                         0.0              0
+5191       2.0    0          1.0             1.0  ...                                    1.0                             0.0                         0.0              0
+5226       0.0    0          1.0             1.0  ...                                    0.0                             1.0                         0.0              0
+5390       0.0    2          0.0             0.0  ...                                    0.0                             1.0                         0.0              1
+860        1.0    1          0.0             0.0  ...                                    1.0                             0.0                         0.0              0
+
+[5634 rows x 24 columns]
+2025-11-07 21:44:35,118 - INFO - (5634, 24)
+2025-11-07 21:44:35,120 - INFO - Columns in the train data are : 24 -> After applyin the constant columns with variance not 0 are : 24 and variance with 0 are : 0
+2025-11-07 21:44:35,121 - INFO - Columns after droping are : Index(['Contract', 'sim', 'Partner_Yes', 'Dependents_Yes', 'MultipleLines_Yes',
+       'InternetService_Fiber optic', 'InternetService_No',
+       'OnlineSecurity_No internet service', 'OnlineSecurity_Yes',
+       'OnlineBackup_No internet service', 'OnlineBackup_Yes',
+       'DeviceProtection_No internet service', 'DeviceProtection_Yes',
+       'TechSupport_No internet service', 'TechSupport_Yes',
+       'StreamingTV_No internet service', 'StreamingTV_Yes',
+       'StreamingMovies_No internet service', 'StreamingMovies_Yes',
+       'PaperlessBilling_Yes', 'PaymentMethod_Credit card (automatic)',
+       'PaymentMethod_Electronic check', 'PaymentMethod_Mailed check',
+       'SeniorCitizen'],
+      dtype='object')
+2025-11-07 21:44:35,121 - INFO - Constant filter Quasi Constant method is applied....
+2025-11-07 21:44:35,123 - INFO - Columns in the train data are : 24 -> After applyin the constant columns with variance not 0 are : 24 and variance with 0 are : 0
+2025-11-07 21:44:35,124 - INFO - Columns after droping are : Index(['Contract', 'sim', 'Partner_Yes', 'Dependents_Yes', 'MultipleLines_Yes',
+       'InternetService_Fiber optic', 'InternetService_No',
+       'OnlineSecurity_No internet service', 'OnlineSecurity_Yes',
+       'OnlineBackup_No internet service', 'OnlineBackup_Yes',
+       'DeviceProtection_No internet service', 'DeviceProtection_Yes',
+       'TechSupport_No internet service', 'TechSupport_Yes',
+       'StreamingTV_No internet service', 'StreamingTV_Yes',
+       'StreamingMovies_No internet service', 'StreamingMovies_Yes',
+       'PaperlessBilling_Yes', 'PaymentMethod_Credit card (automatic)',
+       'PaymentMethod_Electronic check', 'PaymentMethod_Mailed check',
+       'SeniorCitizen'],
+      dtype='object')
+2025-11-07 21:44:35,127 - INFO - Constant filter Constant method is applied....
+2025-11-07 21:44:35,127 - INFO -       tenure  YearStayed  MonthlyCharges_qt_outl  TotalCharges_qt_outl
+2142      21        2016               -0.147316             -0.038911
+1623      54        2019                0.995273              1.027297
+6074       1        2015               -0.963839             -2.013875
+1362       4        2015               -0.018820             -0.896799
+6754       0        2014               -0.184216             -1.521194
+...      ...         ...                     ...                   ...
+3772       1        2015                0.893908             -1.218230
+5191      23        2016                0.744694              0.285781
+5226      12        2015               -0.972106             -0.791398
+5390      12        2015                1.088723             -0.112459
+860       26        2017               -1.509656             -0.622217
+
+[5634 rows x 4 columns]
+2025-11-07 21:44:35,130 - INFO - (5634, 4)
+2025-11-07 21:44:35,131 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-07 21:44:35,131 - INFO - Columns after droping are : Index(['tenure', 'YearStayed', 'MonthlyCharges_qt_outl',
+       'TotalCharges_qt_outl'],
+      dtype='object')
+2025-11-07 21:44:35,132 - INFO - Constant filter Quasi Constant method is applied....
+2025-11-07 21:44:35,132 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-07 21:44:35,133 - INFO - Columns after droping are : Index(['tenure', 'YearStayed', 'MonthlyCharges_qt_outl',
+       'TotalCharges_qt_outl'],
+      dtype='object')
+2025-11-07 21:44:35,134 - INFO - T=27.578, P=0.00000
+2025-11-07 21:44:35,135 - INFO - T=26.342, P=0.00000
+2025-11-07 21:44:35,136 - INFO - T=-12.417, P=0.00000
+2025-11-07 21:44:35,137 - INFO - T=17.258, P=0.00000
+2025-11-07 21:44:35,137 - INFO - Selected Features: ['tenure', 'YearStayed', 'MonthlyCharges_qt_outl', 'TotalCharges_qt_outl']
+2025-11-07 21:44:35,138 - INFO - tenure----->-0.34492502696211425
+2025-11-07 21:44:35,138 - INFO - YearStayed----->-0.33119579927389264
+2025-11-07 21:44:35,139 - INFO - MonthlyCharges_qt_outl----->0.1632422183141177
+2025-11-07 21:44:35,139 - INFO - TotalCharges_qt_outl----->-0.22410829641114854
+2025-11-07 21:44:35,139 - INFO - ['tenure', 'YearStayed', 'MonthlyCharges_qt_outl', 'TotalCharges_qt_outl']
+2025-11-07 21:48:05,802 - INFO - Before shape:(5634, 27)
+2025-11-07 21:48:05,811 - INFO - Chi score data frame :
+                                  Features   Chi_score       p values
+0                                Contract  873.211647  6.537090e-192
+24         PaymentMethod_Electronic check  328.970764   1.610488e-73
+8             InternetService_Fiber optic  286.338882   3.121031e-64
+10     OnlineSecurity_No internet service  222.180842   3.024801e-50
+18        StreamingTV_No internet service  222.180842   3.024801e-50
+16        TechSupport_No internet service  222.180842   3.024801e-50
+20    StreamingMovies_No internet service  222.180842   3.024801e-50
+14   DeviceProtection_No internet service  222.180842   3.024801e-50
+9                      InternetService_No  222.180842   3.024801e-50
+12       OnlineBackup_No internet service  222.180842   3.024801e-50
+11                     OnlineSecurity_Yes  119.252526   9.221060e-28
+17                        TechSupport_Yes  106.046669   7.201899e-25
+4                          Dependents_Yes  104.146764   1.878713e-24
+26                          SeniorCitizen  102.275240   4.831939e-24
+22                   PaperlessBilling_Yes   84.520367   3.802772e-20
+23  PaymentMethod_Credit card (automatic)   80.516452   2.882947e-19
+3                             Partner_Yes   58.775844   1.766973e-14
+25             PaymentMethod_Mailed check   37.176717   1.078943e-09
+13                       OnlineBackup_Yes   24.277148   8.342293e-07
+15                   DeviceProtection_Yes   14.833141   1.174533e-04
+21                    StreamingMovies_Yes   14.429373   1.455148e-04
+19                        StreamingTV_Yes   12.486572   4.098877e-04
+7                       MultipleLines_Yes    4.240435   3.947206e-02
+1                                     sim    1.267501   2.602359e-01
+6          MultipleLines_No phone service    0.401322   5.264072e-01
+2                             gender_Male    0.377925   5.387158e-01
+5                        PhoneService_Yes    0.043591   8.346163e-01
+2025-11-07 21:48:05,813 - INFO - Removed columns: ['MultipleLines_No phone service', 'gender_Male', 'PhoneService_Yes']
+2025-11-07 21:48:05,813 - INFO - After shape:(5634, 24)
+2025-11-07 21:48:05,846 - INFO - Constant filter Constant method is applied....
+2025-11-07 21:48:05,846 - INFO -       Contract  sim  Partner_Yes  Dependents_Yes  ...  PaymentMethod_Credit card (automatic)  PaymentMethod_Electronic check  PaymentMethod_Mailed check  SeniorCitizen
+2142       1.0    2          0.0             1.0  ...                                    0.0                             0.0                         1.0              0
+1623       2.0    1          0.0             0.0  ...                                    0.0                             0.0                         0.0              0
+6074       0.0    0          1.0             0.0  ...                                    0.0                             1.0                         0.0              0
+1362       0.0    1          0.0             0.0  ...                                    0.0                             1.0                         0.0              0
+6754       2.0    2          0.0             1.0  ...                                    0.0                             0.0                         0.0              0
+...        ...  ...          ...             ...  ...                                    ...                             ...                         ...            ...
+3772       0.0    3          1.0             0.0  ...                                    0.0                             1.0                         0.0              0
+5191       2.0    0          1.0             1.0  ...                                    1.0                             0.0                         0.0              0
+5226       0.0    0          1.0             1.0  ...                                    0.0                             1.0                         0.0              0
+5390       0.0    2          0.0             0.0  ...                                    0.0                             1.0                         0.0              1
+860        1.0    1          0.0             0.0  ...                                    1.0                             0.0                         0.0              0
+
+[5634 rows x 24 columns]
+2025-11-07 21:48:05,864 - INFO - (5634, 24)
+2025-11-07 21:48:05,867 - INFO - Columns in the train data are : 24 -> After applyin the constant columns with variance not 0 are : 24 and variance with 0 are : 0
+2025-11-07 21:48:05,868 - INFO - Columns after droping are : Index(['Contract', 'sim', 'Partner_Yes', 'Dependents_Yes', 'MultipleLines_Yes',
+       'InternetService_Fiber optic', 'InternetService_No',
+       'OnlineSecurity_No internet service', 'OnlineSecurity_Yes',
+       'OnlineBackup_No internet service', 'OnlineBackup_Yes',
+       'DeviceProtection_No internet service', 'DeviceProtection_Yes',
+       'TechSupport_No internet service', 'TechSupport_Yes',
+       'StreamingTV_No internet service', 'StreamingTV_Yes',
+       'StreamingMovies_No internet service', 'StreamingMovies_Yes',
+       'PaperlessBilling_Yes', 'PaymentMethod_Credit card (automatic)',
+       'PaymentMethod_Electronic check', 'PaymentMethod_Mailed check',
+       'SeniorCitizen'],
+      dtype='object')
+2025-11-07 21:48:05,868 - INFO - Constant filter Quasi Constant method is applied....
+2025-11-07 21:48:05,870 - INFO - Columns in the train data are : 24 -> After applyin the constant columns with variance not 0 are : 24 and variance with 0 are : 0
+2025-11-07 21:48:05,871 - INFO - Columns after droping are : Index(['Contract', 'sim', 'Partner_Yes', 'Dependents_Yes', 'MultipleLines_Yes',
+       'InternetService_Fiber optic', 'InternetService_No',
+       'OnlineSecurity_No internet service', 'OnlineSecurity_Yes',
+       'OnlineBackup_No internet service', 'OnlineBackup_Yes',
+       'DeviceProtection_No internet service', 'DeviceProtection_Yes',
+       'TechSupport_No internet service', 'TechSupport_Yes',
+       'StreamingTV_No internet service', 'StreamingTV_Yes',
+       'StreamingMovies_No internet service', 'StreamingMovies_Yes',
+       'PaperlessBilling_Yes', 'PaymentMethod_Credit card (automatic)',
+       'PaymentMethod_Electronic check', 'PaymentMethod_Mailed check',
+       'SeniorCitizen'],
+      dtype='object')
+2025-11-07 21:48:05,875 - INFO - Constant filter Constant method is applied....
+2025-11-07 21:48:05,875 - INFO -       tenure  YearStayed  MonthlyCharges_qt_outl  TotalCharges_qt_outl
+2142      21        2016               -0.147316             -0.038911
+1623      54        2019                0.995273              1.027297
+6074       1        2015               -0.963839             -2.013875
+1362       4        2015               -0.018820             -0.896799
+6754       0        2014               -0.184216             -1.521194
+...      ...         ...                     ...                   ...
+3772       1        2015                0.893908             -1.218230
+5191      23        2016                0.744694              0.285781
+5226      12        2015               -0.972106             -0.791398
+5390      12        2015                1.088723             -0.112459
+860       26        2017               -1.509656             -0.622217
+
+[5634 rows x 4 columns]
+2025-11-07 21:48:05,879 - INFO - (5634, 4)
+2025-11-07 21:48:05,880 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-07 21:48:05,880 - INFO - Columns after droping are : Index(['tenure', 'YearStayed', 'MonthlyCharges_qt_outl',
+       'TotalCharges_qt_outl'],
+      dtype='object')
+2025-11-07 21:48:05,880 - INFO - Constant filter Quasi Constant method is applied....
+2025-11-07 21:48:05,881 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-07 21:48:05,882 - INFO - Columns after droping are : Index(['tenure', 'YearStayed', 'MonthlyCharges_qt_outl',
+       'TotalCharges_qt_outl'],
+      dtype='object')
+2025-11-07 21:48:05,883 - INFO - T=27.578, P=0.00000
+2025-11-07 21:48:05,884 - INFO - T=26.342, P=0.00000
+2025-11-07 21:48:05,885 - INFO - T=-12.417, P=0.00000
+2025-11-07 21:48:05,886 - INFO - T=17.258, P=0.00000
+2025-11-07 21:48:05,886 - INFO - Selected Features: ['tenure', 'YearStayed', 'MonthlyCharges_qt_outl', 'TotalCharges_qt_outl']
+2025-11-07 21:48:05,887 - INFO - tenure----->-0.34492502696211425
+2025-11-07 21:48:05,888 - INFO - YearStayed----->-0.33119579927389264
+2025-11-07 21:48:05,888 - INFO - MonthlyCharges_qt_outl----->0.1632422183141177
+2025-11-07 21:48:05,889 - INFO - TotalCharges_qt_outl----->-0.22410829641114854
+2025-11-07 21:48:05,889 - INFO - ['tenure', 'YearStayed', 'MonthlyCharges_qt_outl', 'TotalCharges_qt_outl']
+2025-11-07 22:38:55,653 - INFO - Before shape:(5634, 27)
+2025-11-07 22:38:55,665 - INFO - Chi score data frame :
+                                  Features   Chi_score       p values
+0                                Contract  873.211647  6.537090e-192
+24         PaymentMethod_Electronic check  328.970764   1.610488e-73
+8             InternetService_Fiber optic  286.338882   3.121031e-64
+10     OnlineSecurity_No internet service  222.180842   3.024801e-50
+18        StreamingTV_No internet service  222.180842   3.024801e-50
+16        TechSupport_No internet service  222.180842   3.024801e-50
+20    StreamingMovies_No internet service  222.180842   3.024801e-50
+14   DeviceProtection_No internet service  222.180842   3.024801e-50
+9                      InternetService_No  222.180842   3.024801e-50
+12       OnlineBackup_No internet service  222.180842   3.024801e-50
+11                     OnlineSecurity_Yes  119.252526   9.221060e-28
+17                        TechSupport_Yes  106.046669   7.201899e-25
+4                          Dependents_Yes  104.146764   1.878713e-24
+26                          SeniorCitizen  102.275240   4.831939e-24
+22                   PaperlessBilling_Yes   84.520367   3.802772e-20
+23  PaymentMethod_Credit card (automatic)   80.516452   2.882947e-19
+3                             Partner_Yes   58.775844   1.766973e-14
+25             PaymentMethod_Mailed check   37.176717   1.078943e-09
+13                       OnlineBackup_Yes   24.277148   8.342293e-07
+15                   DeviceProtection_Yes   14.833141   1.174533e-04
+21                    StreamingMovies_Yes   14.429373   1.455148e-04
+19                        StreamingTV_Yes   12.486572   4.098877e-04
+7                       MultipleLines_Yes    4.240435   3.947206e-02
+1                                     sim    1.267501   2.602359e-01
+6          MultipleLines_No phone service    0.401322   5.264072e-01
+2                             gender_Male    0.377925   5.387158e-01
+5                        PhoneService_Yes    0.043591   8.346163e-01
+2025-11-07 22:38:55,667 - INFO - Removed columns: ['MultipleLines_No phone service', 'gender_Male', 'PhoneService_Yes']
+2025-11-07 22:38:55,667 - INFO - After shape:(5634, 24)
+2025-11-07 22:38:55,700 - INFO - Constant filter Constant method is applied....
+2025-11-07 22:38:55,700 - INFO -       Contract  sim  Partner_Yes  Dependents_Yes  ...  PaymentMethod_Credit card (automatic)  PaymentMethod_Electronic check  PaymentMethod_Mailed check  SeniorCitizen
+2142       1.0    2          0.0             1.0  ...                                    0.0                             0.0                         1.0              0
+1623       2.0    1          0.0             0.0  ...                                    0.0                             0.0                         0.0              0
+6074       0.0    0          1.0             0.0  ...                                    0.0                             1.0                         0.0              0
+1362       0.0    1          0.0             0.0  ...                                    0.0                             1.0                         0.0              0
+6754       2.0    2          0.0             1.0  ...                                    0.0                             0.0                         0.0              0
+...        ...  ...          ...             ...  ...                                    ...                             ...                         ...            ...
+3772       0.0    3          1.0             0.0  ...                                    0.0                             1.0                         0.0              0
+5191       2.0    0          1.0             1.0  ...                                    1.0                             0.0                         0.0              0
+5226       0.0    0          1.0             1.0  ...                                    0.0                             1.0                         0.0              0
+5390       0.0    2          0.0             0.0  ...                                    0.0                             1.0                         0.0              1
+860        1.0    1          0.0             0.0  ...                                    1.0                             0.0                         0.0              0
+
+[5634 rows x 24 columns]
+2025-11-07 22:38:55,718 - INFO - (5634, 24)
+2025-11-07 22:38:55,720 - INFO - Columns in the train data are : 24 -> After applyin the constant columns with variance not 0 are : 24 and variance with 0 are : 0
+2025-11-07 22:38:55,721 - INFO - Columns after droping are : Index(['Contract', 'sim', 'Partner_Yes', 'Dependents_Yes', 'MultipleLines_Yes',
+       'InternetService_Fiber optic', 'InternetService_No',
+       'OnlineSecurity_No internet service', 'OnlineSecurity_Yes',
+       'OnlineBackup_No internet service', 'OnlineBackup_Yes',
+       'DeviceProtection_No internet service', 'DeviceProtection_Yes',
+       'TechSupport_No internet service', 'TechSupport_Yes',
+       'StreamingTV_No internet service', 'StreamingTV_Yes',
+       'StreamingMovies_No internet service', 'StreamingMovies_Yes',
+       'PaperlessBilling_Yes', 'PaymentMethod_Credit card (automatic)',
+       'PaymentMethod_Electronic check', 'PaymentMethod_Mailed check',
+       'SeniorCitizen'],
+      dtype='object')
+2025-11-07 22:38:55,721 - INFO - Constant filter Quasi Constant method is applied....
+2025-11-07 22:38:55,723 - INFO - Columns in the train data are : 24 -> After applyin the constant columns with variance not 0 are : 24 and variance with 0 are : 0
+2025-11-07 22:38:55,724 - INFO - Columns after droping are : Index(['Contract', 'sim', 'Partner_Yes', 'Dependents_Yes', 'MultipleLines_Yes',
+       'InternetService_Fiber optic', 'InternetService_No',
+       'OnlineSecurity_No internet service', 'OnlineSecurity_Yes',
+       'OnlineBackup_No internet service', 'OnlineBackup_Yes',
+       'DeviceProtection_No internet service', 'DeviceProtection_Yes',
+       'TechSupport_No internet service', 'TechSupport_Yes',
+       'StreamingTV_No internet service', 'StreamingTV_Yes',
+       'StreamingMovies_No internet service', 'StreamingMovies_Yes',
+       'PaperlessBilling_Yes', 'PaymentMethod_Credit card (automatic)',
+       'PaymentMethod_Electronic check', 'PaymentMethod_Mailed check',
+       'SeniorCitizen'],
+      dtype='object')
+2025-11-07 22:38:55,728 - INFO - Constant filter Constant method is applied....
+2025-11-07 22:38:55,728 - INFO -       tenure  YearStayed  MonthlyCharges_qt_outl  TotalCharges_qt_outl
+2142      21        2016               -0.147316             -0.038911
+1623      54        2019                0.995273              1.027297
+6074       1        2015               -0.963839             -2.013875
+1362       4        2015               -0.018820             -0.896799
+6754       0        2014               -0.184216             -1.521194
+...      ...         ...                     ...                   ...
+3772       1        2015                0.893908             -1.218230
+5191      23        2016                0.744694              0.285781
+5226      12        2015               -0.972106             -0.791398
+5390      12        2015                1.088723             -0.112459
+860       26        2017               -1.509656             -0.622217
+
+[5634 rows x 4 columns]
+2025-11-07 22:38:55,732 - INFO - (5634, 4)
+2025-11-07 22:38:55,733 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-07 22:38:55,733 - INFO - Columns after droping are : Index(['tenure', 'YearStayed', 'MonthlyCharges_qt_outl',
+       'TotalCharges_qt_outl'],
+      dtype='object')
+2025-11-07 22:38:55,733 - INFO - Constant filter Quasi Constant method is applied....
+2025-11-07 22:38:55,734 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-07 22:38:55,735 - INFO - Columns after droping are : Index(['tenure', 'YearStayed', 'MonthlyCharges_qt_outl',
+       'TotalCharges_qt_outl'],
+      dtype='object')
+2025-11-07 22:38:55,736 - INFO - T=27.578, P=0.00000
+2025-11-07 22:38:55,737 - INFO - T=26.342, P=0.00000
+2025-11-07 22:38:55,738 - INFO - T=-12.417, P=0.00000
+2025-11-07 22:38:55,739 - INFO - T=17.258, P=0.00000
+2025-11-07 22:38:55,739 - INFO - Selected Features: ['tenure', 'YearStayed', 'MonthlyCharges_qt_outl', 'TotalCharges_qt_outl']
+2025-11-07 22:38:55,740 - INFO - tenure----->-0.34492502696211425
+2025-11-07 22:38:55,741 - INFO - YearStayed----->-0.33119579927389264
+2025-11-07 22:38:55,741 - INFO - MonthlyCharges_qt_outl----->0.1632422183141177
+2025-11-07 22:38:55,742 - INFO - TotalCharges_qt_outl----->-0.22410829641114854
+2025-11-07 22:38:55,742 - INFO - ['tenure', 'YearStayed', 'MonthlyCharges_qt_outl', 'TotalCharges_qt_outl']
+2025-11-08 11:19:33,839 - INFO - Before shape:(5634, 27)
+2025-11-08 11:19:33,849 - INFO - Chi score data frame :
+                                  Features   Chi_score       p values
+0                                Contract  873.211647  6.537090e-192
+24         PaymentMethod_Electronic check  328.970764   1.610488e-73
+8             InternetService_Fiber optic  286.338882   3.121031e-64
+10     OnlineSecurity_No internet service  222.180842   3.024801e-50
+18        StreamingTV_No internet service  222.180842   3.024801e-50
+16        TechSupport_No internet service  222.180842   3.024801e-50
+20    StreamingMovies_No internet service  222.180842   3.024801e-50
+14   DeviceProtection_No internet service  222.180842   3.024801e-50
+9                      InternetService_No  222.180842   3.024801e-50
+12       OnlineBackup_No internet service  222.180842   3.024801e-50
+11                     OnlineSecurity_Yes  119.252526   9.221060e-28
+17                        TechSupport_Yes  106.046669   7.201899e-25
+4                          Dependents_Yes  104.146764   1.878713e-24
+26                          SeniorCitizen  102.275240   4.831939e-24
+22                   PaperlessBilling_Yes   84.520367   3.802772e-20
+23  PaymentMethod_Credit card (automatic)   80.516452   2.882947e-19
+3                             Partner_Yes   58.775844   1.766973e-14
+25             PaymentMethod_Mailed check   37.176717   1.078943e-09
+13                       OnlineBackup_Yes   24.277148   8.342293e-07
+15                   DeviceProtection_Yes   14.833141   1.174533e-04
+21                    StreamingMovies_Yes   14.429373   1.455148e-04
+19                        StreamingTV_Yes   12.486572   4.098877e-04
+7                       MultipleLines_Yes    4.240435   3.947206e-02
+1                                     sim    1.267501   2.602359e-01
+6          MultipleLines_No phone service    0.401322   5.264072e-01
+2                             gender_Male    0.377925   5.387158e-01
+5                        PhoneService_Yes    0.043591   8.346163e-01
+2025-11-08 11:19:33,850 - INFO - Removed columns: ['MultipleLines_No phone service', 'gender_Male', 'PhoneService_Yes']
+2025-11-08 11:19:33,850 - INFO - After shape:(5634, 24)
+2025-11-08 11:19:33,878 - INFO - Constant filter Constant method is applied....
+2025-11-08 11:19:33,878 - INFO -       Contract  sim  Partner_Yes  Dependents_Yes  ...  PaymentMethod_Credit card (automatic)  PaymentMethod_Electronic check  PaymentMethod_Mailed check  SeniorCitizen
+2142       1.0    2          0.0             1.0  ...                                    0.0                             0.0                         1.0              0
+1623       2.0    1          0.0             0.0  ...                                    0.0                             0.0                         0.0              0
+6074       0.0    0          1.0             0.0  ...                                    0.0                             1.0                         0.0              0
+1362       0.0    1          0.0             0.0  ...                                    0.0                             1.0                         0.0              0
+6754       2.0    2          0.0             1.0  ...                                    0.0                             0.0                         0.0              0
+...        ...  ...          ...             ...  ...                                    ...                             ...                         ...            ...
+3772       0.0    3          1.0             0.0  ...                                    0.0                             1.0                         0.0              0
+5191       2.0    0          1.0             1.0  ...                                    1.0                             0.0                         0.0              0
+5226       0.0    0          1.0             1.0  ...                                    0.0                             1.0                         0.0              0
+5390       0.0    2          0.0             0.0  ...                                    0.0                             1.0                         0.0              1
+860        1.0    1          0.0             0.0  ...                                    1.0                             0.0                         0.0              0
+
+[5634 rows x 24 columns]
+2025-11-08 11:19:33,891 - INFO - (5634, 24)
+2025-11-08 11:19:33,894 - INFO - Columns in the train data are : 24 -> After applyin the constant columns with variance not 0 are : 24 and variance with 0 are : 0
+2025-11-08 11:19:33,895 - INFO - Columns after droping are : Index(['Contract', 'sim', 'Partner_Yes', 'Dependents_Yes', 'MultipleLines_Yes',
+       'InternetService_Fiber optic', 'InternetService_No',
+       'OnlineSecurity_No internet service', 'OnlineSecurity_Yes',
+       'OnlineBackup_No internet service', 'OnlineBackup_Yes',
+       'DeviceProtection_No internet service', 'DeviceProtection_Yes',
+       'TechSupport_No internet service', 'TechSupport_Yes',
+       'StreamingTV_No internet service', 'StreamingTV_Yes',
+       'StreamingMovies_No internet service', 'StreamingMovies_Yes',
+       'PaperlessBilling_Yes', 'PaymentMethod_Credit card (automatic)',
+       'PaymentMethod_Electronic check', 'PaymentMethod_Mailed check',
+       'SeniorCitizen'],
+      dtype='object')
+2025-11-08 11:19:33,895 - INFO - Constant filter Quasi Constant method is applied....
+2025-11-08 11:19:33,897 - INFO - Columns in the train data are : 24 -> After applyin the constant columns with variance not 0 are : 24 and variance with 0 are : 0
+2025-11-08 11:19:33,897 - INFO - Columns after droping are : Index(['Contract', 'sim', 'Partner_Yes', 'Dependents_Yes', 'MultipleLines_Yes',
+       'InternetService_Fiber optic', 'InternetService_No',
+       'OnlineSecurity_No internet service', 'OnlineSecurity_Yes',
+       'OnlineBackup_No internet service', 'OnlineBackup_Yes',
+       'DeviceProtection_No internet service', 'DeviceProtection_Yes',
+       'TechSupport_No internet service', 'TechSupport_Yes',
+       'StreamingTV_No internet service', 'StreamingTV_Yes',
+       'StreamingMovies_No internet service', 'StreamingMovies_Yes',
+       'PaperlessBilling_Yes', 'PaymentMethod_Credit card (automatic)',
+       'PaymentMethod_Electronic check', 'PaymentMethod_Mailed check',
+       'SeniorCitizen'],
+      dtype='object')
+2025-11-08 11:19:33,901 - INFO - Constant filter Constant method is applied....
+2025-11-08 11:19:33,901 - INFO -       tenure  YearStayed  MonthlyCharges_qt_outl  TotalCharges_qt_outl
+2142      21        2016               -0.147316             -0.038911
+1623      54        2019                0.995273              1.027297
+6074       1        2015               -0.963839             -2.013875
+1362       4        2015               -0.018820             -0.896799
+6754       0        2014               -0.184216             -1.521194
+...      ...         ...                     ...                   ...
+3772       1        2015                0.893908             -1.218230
+5191      23        2016                0.744694              0.285781
+5226      12        2015               -0.972106             -0.791398
+5390      12        2015                1.088723             -0.112459
+860       26        2017               -1.509656             -0.622217
+
+[5634 rows x 4 columns]
+2025-11-08 11:19:33,905 - INFO - (5634, 4)
+2025-11-08 11:19:33,905 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-08 11:19:33,906 - INFO - Columns after droping are : Index(['tenure', 'YearStayed', 'MonthlyCharges_qt_outl',
+       'TotalCharges_qt_outl'],
+      dtype='object')
+2025-11-08 11:19:33,906 - INFO - Constant filter Quasi Constant method is applied....
+2025-11-08 11:19:33,907 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-08 11:19:33,907 - INFO - Columns after droping are : Index(['tenure', 'YearStayed', 'MonthlyCharges_qt_outl',
+       'TotalCharges_qt_outl'],
+      dtype='object')
+2025-11-08 11:19:33,908 - INFO - T=27.578, P=0.00000
+2025-11-08 11:19:33,910 - INFO - T=26.342, P=0.00000
+2025-11-08 11:19:33,911 - INFO - T=-12.417, P=0.00000
+2025-11-08 11:19:33,912 - INFO - T=17.258, P=0.00000
+2025-11-08 11:19:33,912 - INFO - Selected Features: ['tenure', 'YearStayed', 'MonthlyCharges_qt_outl', 'TotalCharges_qt_outl']
+2025-11-08 11:19:33,913 - INFO - tenure----->-0.34492502696211425
+2025-11-08 11:19:33,913 - INFO - YearStayed----->-0.33119579927389264
+2025-11-08 11:19:33,914 - INFO - MonthlyCharges_qt_outl----->0.1632422183141177
+2025-11-08 11:19:33,914 - INFO - TotalCharges_qt_outl----->-0.22410829641114854
+2025-11-08 11:19:33,914 - INFO - ['tenure', 'YearStayed', 'MonthlyCharges_qt_outl', 'TotalCharges_qt_outl']
+2025-11-08 11:20:49,224 - INFO - Before shape:(5634, 27)
+2025-11-08 11:20:49,233 - INFO - Chi score data frame :
+                                  Features   Chi_score       p values
+0                                Contract  873.211647  6.537090e-192
+24         PaymentMethod_Electronic check  328.970764   1.610488e-73
+8             InternetService_Fiber optic  286.338882   3.121031e-64
+10     OnlineSecurity_No internet service  222.180842   3.024801e-50
+18        StreamingTV_No internet service  222.180842   3.024801e-50
+16        TechSupport_No internet service  222.180842   3.024801e-50
+20    StreamingMovies_No internet service  222.180842   3.024801e-50
+14   DeviceProtection_No internet service  222.180842   3.024801e-50
+9                      InternetService_No  222.180842   3.024801e-50
+12       OnlineBackup_No internet service  222.180842   3.024801e-50
+11                     OnlineSecurity_Yes  119.252526   9.221060e-28
+17                        TechSupport_Yes  106.046669   7.201899e-25
+4                          Dependents_Yes  104.146764   1.878713e-24
+26                          SeniorCitizen  102.275240   4.831939e-24
+22                   PaperlessBilling_Yes   84.520367   3.802772e-20
+23  PaymentMethod_Credit card (automatic)   80.516452   2.882947e-19
+3                             Partner_Yes   58.775844   1.766973e-14
+25             PaymentMethod_Mailed check   37.176717   1.078943e-09
+13                       OnlineBackup_Yes   24.277148   8.342293e-07
+15                   DeviceProtection_Yes   14.833141   1.174533e-04
+21                    StreamingMovies_Yes   14.429373   1.455148e-04
+19                        StreamingTV_Yes   12.486572   4.098877e-04
+7                       MultipleLines_Yes    4.240435   3.947206e-02
+1                                     sim    1.267501   2.602359e-01
+6          MultipleLines_No phone service    0.401322   5.264072e-01
+2                             gender_Male    0.377925   5.387158e-01
+5                        PhoneService_Yes    0.043591   8.346163e-01
+2025-11-08 11:20:49,235 - INFO - Removed columns: ['MultipleLines_No phone service', 'gender_Male', 'PhoneService_Yes']
+2025-11-08 11:20:49,235 - INFO - After shape:(5634, 24)
+2025-11-08 11:20:49,272 - INFO - Constant filter Constant method is applied....
+2025-11-08 11:20:49,272 - INFO -       Contract  sim  Partner_Yes  Dependents_Yes  ...  PaymentMethod_Credit card (automatic)  PaymentMethod_Electronic check  PaymentMethod_Mailed check  SeniorCitizen
+2142       1.0    2          0.0             1.0  ...                                    0.0                             0.0                         1.0              0
+1623       2.0    1          0.0             0.0  ...                                    0.0                             0.0                         0.0              0
+6074       0.0    0          1.0             0.0  ...                                    0.0                             1.0                         0.0              0
+1362       0.0    1          0.0             0.0  ...                                    0.0                             1.0                         0.0              0
+6754       2.0    2          0.0             1.0  ...                                    0.0                             0.0                         0.0              0
+...        ...  ...          ...             ...  ...                                    ...                             ...                         ...            ...
+3772       0.0    3          1.0             0.0  ...                                    0.0                             1.0                         0.0              0
+5191       2.0    0          1.0             1.0  ...                                    1.0                             0.0                         0.0              0
+5226       0.0    0          1.0             1.0  ...                                    0.0                             1.0                         0.0              0
+5390       0.0    2          0.0             0.0  ...                                    0.0                             1.0                         0.0              1
+860        1.0    1          0.0             0.0  ...                                    1.0                             0.0                         0.0              0
+
+[5634 rows x 24 columns]
+2025-11-08 11:20:49,289 - INFO - (5634, 24)
+2025-11-08 11:20:49,291 - INFO - Columns in the train data are : 24 -> After applyin the constant columns with variance not 0 are : 24 and variance with 0 are : 0
+2025-11-08 11:20:49,292 - INFO - Columns after droping are : Index(['Contract', 'sim', 'Partner_Yes', 'Dependents_Yes', 'MultipleLines_Yes',
+       'InternetService_Fiber optic', 'InternetService_No',
+       'OnlineSecurity_No internet service', 'OnlineSecurity_Yes',
+       'OnlineBackup_No internet service', 'OnlineBackup_Yes',
+       'DeviceProtection_No internet service', 'DeviceProtection_Yes',
+       'TechSupport_No internet service', 'TechSupport_Yes',
+       'StreamingTV_No internet service', 'StreamingTV_Yes',
+       'StreamingMovies_No internet service', 'StreamingMovies_Yes',
+       'PaperlessBilling_Yes', 'PaymentMethod_Credit card (automatic)',
+       'PaymentMethod_Electronic check', 'PaymentMethod_Mailed check',
+       'SeniorCitizen'],
+      dtype='object')
+2025-11-08 11:20:49,292 - INFO - Constant filter Quasi Constant method is applied....
+2025-11-08 11:20:49,294 - INFO - Columns in the train data are : 24 -> After applyin the constant columns with variance not 0 are : 24 and variance with 0 are : 0
+2025-11-08 11:20:49,295 - INFO - Columns after droping are : Index(['Contract', 'sim', 'Partner_Yes', 'Dependents_Yes', 'MultipleLines_Yes',
+       'InternetService_Fiber optic', 'InternetService_No',
+       'OnlineSecurity_No internet service', 'OnlineSecurity_Yes',
+       'OnlineBackup_No internet service', 'OnlineBackup_Yes',
+       'DeviceProtection_No internet service', 'DeviceProtection_Yes',
+       'TechSupport_No internet service', 'TechSupport_Yes',
+       'StreamingTV_No internet service', 'StreamingTV_Yes',
+       'StreamingMovies_No internet service', 'StreamingMovies_Yes',
+       'PaperlessBilling_Yes', 'PaymentMethod_Credit card (automatic)',
+       'PaymentMethod_Electronic check', 'PaymentMethod_Mailed check',
+       'SeniorCitizen'],
+      dtype='object')
+2025-11-08 11:20:49,299 - INFO - Constant filter Constant method is applied....
+2025-11-08 11:20:49,299 - INFO -       tenure  YearStayed  MonthlyCharges_qt_outl  TotalCharges_qt_outl
+2142      21        2016               -0.147316             -0.038911
+1623      54        2019                0.995273              1.027297
+6074       1        2015               -0.963839             -2.013875
+1362       4        2015               -0.018820             -0.896799
+6754       0        2014               -0.184216             -1.521194
+...      ...         ...                     ...                   ...
+3772       1        2015                0.893908             -1.218230
+5191      23        2016                0.744694              0.285781
+5226      12        2015               -0.972106             -0.791398
+5390      12        2015                1.088723             -0.112459
+860       26        2017               -1.509656             -0.622217
+
+[5634 rows x 4 columns]
+2025-11-08 11:20:49,304 - INFO - (5634, 4)
+2025-11-08 11:20:49,305 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-08 11:20:49,306 - INFO - Columns after droping are : Index(['tenure', 'YearStayed', 'MonthlyCharges_qt_outl',
+       'TotalCharges_qt_outl'],
+      dtype='object')
+2025-11-08 11:20:49,306 - INFO - Constant filter Quasi Constant method is applied....
+2025-11-08 11:20:49,307 - INFO - Columns in the train data are : 4 -> After applyin the constant columns with variance not 0 are : 4 and variance with 0 are : 0
+2025-11-08 11:20:49,307 - INFO - Columns after droping are : Index(['tenure', 'YearStayed', 'MonthlyCharges_qt_outl',
+       'TotalCharges_qt_outl'],
+      dtype='object')
+2025-11-08 11:20:49,308 - INFO - T=27.578, P=0.00000
+2025-11-08 11:20:49,309 - INFO - T=26.342, P=0.00000
+2025-11-08 11:20:49,311 - INFO - T=-12.417, P=0.00000
+2025-11-08 11:20:49,312 - INFO - T=17.258, P=0.00000
+2025-11-08 11:20:49,312 - INFO - Selected Features: ['tenure', 'YearStayed', 'MonthlyCharges_qt_outl', 'TotalCharges_qt_outl']
+2025-11-08 11:20:49,313 - INFO - tenure----->-0.34492502696211425
+2025-11-08 11:20:49,313 - INFO - YearStayed----->-0.33119579927389264
+2025-11-08 11:20:49,314 - INFO - MonthlyCharges_qt_outl----->0.1632422183141177
+2025-11-08 11:20:49,314 - INFO - TotalCharges_qt_outl----->-0.22410829641114854
+2025-11-08 11:20:49,314 - INFO - ['tenure', 'YearStayed', 'MonthlyCharges_qt_outl', 'TotalCharges_qt_outl']

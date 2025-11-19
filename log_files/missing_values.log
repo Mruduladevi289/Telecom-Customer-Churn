@@ -1,0 +1,992 @@
+2025-11-07 16:37:46,826 - INFO - Iterative imputer started...
+2025-11-07 16:37:46,826 - ERROR - <class 'AttributeError'> at line 20: 'Iterative' object has no attribute 'isnull'
+2025-11-07 16:47:59,870 - INFO - Iterative imputer started...
+2025-11-07 16:47:59,870 - ERROR - <class 'UnboundLocalError'> at line 16: cannot access local variable 'df_imputed' where it is not associated with a value
+2025-11-07 16:49:04,272 - INFO - Iterative imputer started...
+2025-11-07 16:49:04,293 - INFO - Checking the null values :-customerID          1
+gender              0
+SeniorCitizen       0
+Partner             0
+Dependents          0
+tenure              0
+PhoneService        0
+MultipleLines       0
+InternetService     0
+OnlineSecurity      0
+OnlineBackup        0
+DeviceProtection    0
+TechSupport         0
+StreamingTV         0
+StreamingMovies     0
+Contract            0
+PaperlessBilling    0
+PaymentMethod       0
+MonthlyCharges      0
+TotalCharges        0
+Churn               0
+YearStayed          0
+sim                 0
+dtype: int64
+2025-11-07 16:49:04,298 - ERROR - <class 'ValueError'> at line 19: could not convert string to float: '7590-VHVEG'
+2025-11-07 16:56:04,598 - INFO - Iterative imputer started...
+2025-11-07 16:56:04,598 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed']
+2025-11-07 16:56:04,599 - INFO - Null values before imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+YearStayed        0
+dtype: int64
+2025-11-07 16:56:04,627 - ERROR - <class 'NameError'> at line 28: name 'df1' is not defined
+2025-11-07 17:18:47,883 - INFO - Iterative imputer started...
+2025-11-07 17:18:47,883 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 17:18:47,884 - INFO - Null values before imputation:
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 17:18:47,977 - ERROR - <class 'NameError'> at line 28: name 'df1' is not defined
+2025-11-07 17:18:47,977 - INFO - Iterative imputer started...
+2025-11-07 17:18:47,977 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 17:18:47,978 - INFO - Null values before imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 17:18:48,002 - ERROR - <class 'NameError'> at line 28: name 'df1' is not defined
+2025-11-07 17:26:32,216 - INFO - Iterative imputer started...
+2025-11-07 17:26:32,217 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 17:26:32,217 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 17:26:32,330 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 17:26:32,330 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 17:26:32,331 - INFO - Iterative imputer started...
+2025-11-07 17:26:32,331 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 17:26:32,332 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 17:26:32,361 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 17:26:32,362 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 17:28:11,924 - INFO - Iterative imputer started...
+2025-11-07 17:28:11,925 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 17:28:11,925 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 17:28:12,020 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 17:28:12,021 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 17:28:12,021 - INFO - Iterative imputer started...
+2025-11-07 17:28:12,022 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 17:28:12,022 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 17:28:12,046 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 17:28:12,047 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 17:28:38,211 - INFO - Iterative imputer started...
+2025-11-07 17:28:38,212 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 17:28:38,212 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 17:28:38,304 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 17:28:38,305 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 17:28:38,305 - INFO - Iterative imputer started...
+2025-11-07 17:28:38,306 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 17:28:38,306 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 17:28:38,330 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 17:28:38,331 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 17:29:09,495 - INFO - Iterative imputer started...
+2025-11-07 17:29:09,496 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+YearStayed        0
+dtype: int64
+2025-11-07 17:29:09,496 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed']
+2025-11-07 17:29:09,526 - INFO - Imputation complete. Shape: (7043, 4)
+2025-11-07 17:29:09,527 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+YearStayed        0
+dtype: int64
+2025-11-07 17:36:26,126 - INFO - Iterative imputer started...
+2025-11-07 17:36:26,127 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 17:36:26,127 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 17:36:26,221 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 17:36:26,222 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 17:36:26,222 - INFO - Iterative imputer started...
+2025-11-07 17:36:26,223 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 17:36:26,223 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 17:36:26,247 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 17:36:26,248 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 18:21:02,975 - INFO - Iterative imputer started...
+2025-11-07 18:21:02,976 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 18:21:02,976 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 18:21:03,068 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 18:21:03,069 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 18:21:03,069 - INFO - Iterative imputer started...
+2025-11-07 18:21:03,070 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 18:21:03,070 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 18:21:03,094 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 18:21:03,094 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 18:22:06,023 - INFO - Iterative imputer started...
+2025-11-07 18:22:06,024 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 18:22:06,024 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 18:22:06,119 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 18:22:06,120 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 18:22:06,121 - INFO - Iterative imputer started...
+2025-11-07 18:22:06,121 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 18:22:06,121 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 18:22:06,145 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 18:22:06,146 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 18:23:35,539 - INFO - Iterative imputer started...
+2025-11-07 18:23:35,540 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 18:23:35,540 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 18:23:35,645 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 18:23:35,646 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 18:23:35,646 - INFO - Iterative imputer started...
+2025-11-07 18:23:35,647 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 18:23:35,647 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 18:23:35,674 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 18:23:35,675 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 18:34:11,291 - INFO - Iterative imputer started...
+2025-11-07 18:34:11,292 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 18:34:11,292 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 18:34:11,399 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 18:34:11,400 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 18:34:11,400 - INFO - Iterative imputer started...
+2025-11-07 18:34:11,401 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 18:34:11,401 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 18:34:11,428 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 18:34:11,429 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:17:20,828 - INFO - Iterative imputer started...
+2025-11-07 19:17:20,828 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 19:17:20,829 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:17:20,920 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 19:17:20,921 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:17:20,921 - INFO - Iterative imputer started...
+2025-11-07 19:17:20,921 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 19:17:20,921 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:17:20,945 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 19:17:20,946 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:18:10,311 - INFO - Iterative imputer started...
+2025-11-07 19:18:10,312 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 19:18:10,312 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:18:10,420 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 19:18:10,421 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:18:10,421 - INFO - Iterative imputer started...
+2025-11-07 19:18:10,422 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 19:18:10,422 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:18:10,449 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 19:18:10,450 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:20:21,095 - INFO - Iterative imputer started...
+2025-11-07 19:20:21,096 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 19:20:21,096 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:20:21,192 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 19:20:21,193 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:20:21,193 - INFO - Iterative imputer started...
+2025-11-07 19:20:21,193 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 19:20:21,193 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:20:21,219 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 19:20:21,220 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:21:41,500 - INFO - Iterative imputer started...
+2025-11-07 19:21:41,501 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 19:21:41,501 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:21:41,596 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 19:21:41,597 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:21:41,597 - INFO - Iterative imputer started...
+2025-11-07 19:21:41,598 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 19:21:41,598 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:21:41,623 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 19:21:41,624 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:25:38,090 - INFO - Iterative imputer started...
+2025-11-07 19:25:38,091 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 19:25:38,091 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:25:38,190 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 19:25:38,190 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:25:38,191 - INFO - Iterative imputer started...
+2025-11-07 19:25:38,191 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 19:25:38,191 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:25:38,215 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 19:25:38,216 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:31:23,019 - INFO - Iterative imputer started...
+2025-11-07 19:31:23,019 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 19:31:23,020 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:31:23,122 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 19:31:23,123 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:31:23,123 - INFO - Iterative imputer started...
+2025-11-07 19:31:23,124 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 19:31:23,124 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:31:23,148 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 19:31:23,148 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:51:03,676 - INFO - Iterative imputer started...
+2025-11-07 19:51:03,677 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 19:51:03,677 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:51:03,770 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 19:51:03,771 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:51:03,771 - INFO - Iterative imputer started...
+2025-11-07 19:51:03,772 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 19:51:03,772 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:51:03,796 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 19:51:03,796 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:53:07,899 - INFO - Iterative imputer started...
+2025-11-07 19:53:07,900 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 19:53:07,900 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:53:08,006 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 19:53:08,006 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:53:08,007 - INFO - Iterative imputer started...
+2025-11-07 19:53:08,007 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 19:53:08,007 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:53:08,037 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 19:53:08,037 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:55:15,968 - INFO - Iterative imputer started...
+2025-11-07 19:55:15,969 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 19:55:15,969 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:55:16,070 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 19:55:16,070 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 19:55:16,071 - INFO - Iterative imputer started...
+2025-11-07 19:55:16,071 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 19:55:16,071 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 19:55:16,096 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 19:55:16,097 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 20:01:21,696 - INFO - Iterative imputer started...
+2025-11-07 20:01:21,697 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 20:01:21,697 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 20:01:21,798 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 20:01:21,799 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 20:01:21,799 - INFO - Iterative imputer started...
+2025-11-07 20:01:21,800 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 20:01:21,800 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 20:01:21,825 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 20:01:21,825 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 20:09:27,338 - INFO - Iterative imputer started...
+2025-11-07 20:09:27,339 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 20:09:27,339 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 20:09:27,441 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 20:09:27,441 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 20:09:27,442 - INFO - Iterative imputer started...
+2025-11-07 20:09:27,442 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 20:09:27,442 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 20:09:27,469 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 20:09:27,470 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 21:32:37,910 - INFO - Iterative imputer started...
+2025-11-07 21:32:37,911 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 21:32:37,911 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 21:32:38,058 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 21:32:38,059 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 21:32:38,059 - INFO - Iterative imputer started...
+2025-11-07 21:32:38,060 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 21:32:38,060 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 21:32:38,098 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 21:32:38,098 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 21:37:07,786 - INFO - Iterative imputer started...
+2025-11-07 21:37:07,787 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 21:37:07,787 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 21:37:07,937 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 21:37:07,938 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 21:37:07,939 - INFO - Iterative imputer started...
+2025-11-07 21:37:07,940 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 21:37:07,940 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 21:37:07,979 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 21:37:07,980 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 21:40:14,085 - INFO - Iterative imputer started...
+2025-11-07 21:40:14,086 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 21:40:14,086 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 21:40:14,236 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 21:40:14,237 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 21:40:14,237 - INFO - Iterative imputer started...
+2025-11-07 21:40:14,238 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 21:40:14,238 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 21:40:14,277 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 21:40:14,277 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 21:44:31,389 - INFO - Iterative imputer started...
+2025-11-07 21:44:31,390 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 21:44:31,390 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 21:44:31,539 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 21:44:31,540 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 21:44:31,541 - INFO - Iterative imputer started...
+2025-11-07 21:44:31,542 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 21:44:31,542 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 21:44:31,581 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 21:44:31,582 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 21:48:01,746 - INFO - Iterative imputer started...
+2025-11-07 21:48:01,748 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 21:48:01,748 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 21:48:01,891 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 21:48:01,892 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 21:48:01,892 - INFO - Iterative imputer started...
+2025-11-07 21:48:01,893 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 21:48:01,893 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 21:48:01,934 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 21:48:01,935 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 22:38:51,525 - INFO - Iterative imputer started...
+2025-11-07 22:38:51,526 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-07 22:38:51,526 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 22:38:51,671 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-07 22:38:51,672 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-07 22:38:51,672 - INFO - Iterative imputer started...
+2025-11-07 22:38:51,673 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-07 22:38:51,673 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-07 22:38:51,709 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-07 22:38:51,710 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-08 11:19:30,026 - INFO - Iterative imputer started...
+2025-11-08 11:19:30,027 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-08 11:19:30,027 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-08 11:19:30,172 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-08 11:19:30,173 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-08 11:19:30,173 - INFO - Iterative imputer started...
+2025-11-08 11:19:30,174 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-08 11:19:30,174 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-08 11:19:30,210 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-08 11:19:30,211 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-08 11:20:44,667 - INFO - Iterative imputer started...
+2025-11-08 11:20:44,668 - INFO - Checking the null values :-
+SeniorCitizen      0
+tenure             0
+MonthlyCharges     0
+TotalCharges      10
+YearStayed         0
+dtype: int64
+2025-11-08 11:20:44,668 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-08 11:20:44,809 - INFO - Imputation complete. Shape: (5634, 5)
+2025-11-08 11:20:44,810 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64
+2025-11-08 11:20:44,810 - INFO - Iterative imputer started...
+2025-11-08 11:20:44,811 - INFO - Checking the null values :-
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      1
+YearStayed        0
+dtype: int64
+2025-11-08 11:20:44,811 - INFO - Numeric columns selected for imputation: ['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges', 'YearStayed']
+2025-11-08 11:20:44,848 - INFO - Imputation complete. Shape: (1409, 5)
+2025-11-08 11:20:44,848 - INFO - Missing values after imputation:
+SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+TotalCharges      0
+YearStayed        0
+dtype: int64

@@ -1,0 +1,923 @@
+2025-11-07 18:05:33,746 - ERROR - <class 'AttributeError'> at line 16: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:33,747 - ERROR - <class 'AttributeError'> at line 30: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:33,747 - ERROR - <class 'AttributeError'> at line 44: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:33,747 - ERROR - <class 'AttributeError'> at line 60: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:33,747 - ERROR - <class 'AttributeError'> at line 79: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:33,749 - ERROR - <class 'AttributeError'> at line 98: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:33,749 - ERROR - <class 'AttributeError'> at line 114: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:33,749 - ERROR - <class 'AttributeError'> at line 129: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:53,278 - ERROR - <class 'AttributeError'> at line 16: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:53,278 - ERROR - <class 'AttributeError'> at line 30: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:53,278 - ERROR - <class 'AttributeError'> at line 44: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:53,279 - ERROR - <class 'AttributeError'> at line 60: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:53,279 - ERROR - <class 'AttributeError'> at line 79: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:53,279 - ERROR - <class 'AttributeError'> at line 98: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:53,279 - ERROR - <class 'AttributeError'> at line 114: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:53,279 - ERROR - <class 'AttributeError'> at line 129: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:05:53,279 - ERROR - <class 'AttributeError'> at line 142: 'VariableTrans' object has no attribute 'select_dtypes'
+2025-11-07 18:15:38,407 - ERROR - <class 'sklearn.utils._param_validation.InvalidParameterError'> at line 17: The 'method' parameter of power_transform must be a str among {'yeo-johnson', 'box-cox'}. Got 'Boxcox' instead.
+2025-11-07 18:15:38,417 - INFO - Quantile transformation completed successfully.
+2025-11-07 18:15:38,460 - INFO - customerID           1
+gender               0
+SeniorCitizen        0
+Partner              0
+Dependents           0
+tenure               0
+PhoneService         0
+MultipleLines        0
+InternetService      0
+OnlineSecurity       0
+OnlineBackup         0
+DeviceProtection     0
+TechSupport          0
+StreamingTV          0
+StreamingMovies      0
+Contract             0
+PaperlessBilling     0
+PaymentMethod        0
+MonthlyCharges       0
+TotalCharges         0
+Churn                0
+YearStayed           0
+sim                  0
+SeniorCitizen_qt     0
+tenure_qt            0
+MonthlyCharges_qt    0
+YearStayed_qt        0
+dtype: int64
+2025-11-07 18:15:38,461 - INFO -    customerID  gender  SeniorCitizen Partner Dependents  tenure PhoneService  ... Churn YearStayed     sim SeniorCitizen_qt tenure_qt MonthlyCharges_qt YearStayed_qt
+0  7590-VHVEG  Female              0     Yes         No       1           No  ...    No       2015     Jio        -5.199338 -1.694923         -0.726606     -1.012474
+1  5575-GNVDE    Male              0      No         No      34          Yes  ...    No       2017  Airtel        -5.199338  0.124523         -0.269375      0.037646
+2  3668-QPYBK    Male              0      No         No       2          Yes  ...   Yes       2015      Vi        -5.199338 -1.250242         -0.371687     -1.012474
+3  7795-CFOCW    Male              0      No         No      45           No  ...    No       2018  Airtel        -5.199338  0.381675         -0.618078      0.326900
+4  9237-HQITU  Female              0      No         No       2          Yes  ...   Yes       2015  Airtel        -5.199338 -1.250242          0.018820     -1.012474
+5  9305-CDSKC  Female              0      No         No       8          Yes  ...   Yes       2015      Vi        -5.199338 -0.715218          1.107059     -1.012474
+6  1452-KIOVK    Male              0      No        Yes      22          Yes  ...    No       2016     Jio        -5.199338 -0.191865          0.622621     -0.296607
+7  6713-OKOMC  Female              0      No         No      10           No  ...    No       2015    BSNL        -5.199338 -0.607463         -0.729877     -1.012474
+8  7892-POOKP  Female              0     Yes         No      28          Yes  ...   Yes       2017  Airtel        -5.199338 -0.018820          1.425011      0.037646
+9  6388-TABGU    Male              0      No        Yes      62          Yes  ...    No       2020     Jio        -5.199338  0.901416         -0.283522      5.199338
+
+[10 rows x 27 columns]
+2025-11-07 18:15:38,476 - INFO - Square Root transformation completed successfully.
+2025-11-07 18:15:38,476 - INFO -       SeniorCitizen  tenure  MonthlyCharges  YearStayed  SeniorCitizen_sqrt  tenure_sqrt  MonthlyCharges_sqrt  YearStayed_sqrt
+0              True    True            True        True                True         True                 True             True
+1              True    True            True        True                True         True                 True             True
+2              True    True            True        True                True         True                 True             True
+3              True    True            True        True                True         True                 True             True
+4              True    True            True        True                True         True                 True             True
+...             ...     ...             ...         ...                 ...          ...                  ...              ...
+7038           True    True            True        True                True         True                 True             True
+7039           True    True            True        True                True         True                 True             True
+7040           True    True            True        True                True         True                 True             True
+7041           True    True            True        True                True         True                 True             True
+7042           True    True            True        True                True         True                 True             True
+
+[7043 rows x 8 columns]
+2025-11-07 18:15:38,482 - INFO - Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed',
+       'SeniorCitizen_log', 'tenure_log', 'MonthlyCharges_log',
+       'YearStayed_log'],
+      dtype='object')
+2025-11-07 18:15:38,482 - INFO - <class 'pandas.core.frame.DataFrame'>
+2025-11-07 18:15:38,482 - INFO - Log(+1) transformation completed successfully.
+2025-11-07 18:15:38,482 - INFO -       SeniorCitizen  tenure  MonthlyCharges  YearStayed  SeniorCitizen_log  tenure_log  MonthlyCharges_log  YearStayed_log
+0              True    True            True        True               True        True                True            True
+1              True    True            True        True               True        True                True            True
+2              True    True            True        True               True        True                True            True
+3              True    True            True        True               True        True                True            True
+4              True    True            True        True               True        True                True            True
+...             ...     ...             ...         ...                ...         ...                 ...             ...
+7038           True    True            True        True               True        True                True            True
+7039           True    True            True        True               True        True                True            True
+7040           True    True            True        True               True        True                True            True
+7041           True    True            True        True               True        True                True            True
+7042           True    True            True        True               True        True                True            True
+
+[7043 rows x 8 columns]
+2025-11-07 18:15:38,487 - INFO - SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+YearStayed        0
+dtype: int64
+2025-11-07 18:15:38,490 - INFO - Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed',
+       'SeniorCitizen_exp', 'tenure_exp', 'MonthlyCharges_exp',
+       'YearStayed_exp'],
+      dtype='object')
+2025-11-07 18:15:38,490 - INFO - <class 'pandas.core.frame.DataFrame'>
+2025-11-07 18:15:38,490 - INFO - SeniorCitizen         7043
+tenure                7043
+MonthlyCharges        7043
+YearStayed            7043
+SeniorCitizen_exp     7043
+tenure_exp            7043
+MonthlyCharges_exp    7043
+YearStayed_exp           0
+dtype: int64
+2025-11-07 18:15:38,491 - INFO - exp transformation completed successfully.
+2025-11-07 18:15:38,492 - INFO - Cube root Root transformation completed successfully.
+2025-11-07 18:15:38,493 - INFO - Tanh root Root transformation completed successfully.
+2025-11-07 18:15:38,500 - INFO - Quantile rank transformation completed successfully.
+2025-11-07 18:16:53,279 - ERROR - <class 'ValueError'> at line 17: The Box-Cox transformation can only be applied to strictly positive data
+2025-11-07 18:16:53,288 - INFO - Quantile transformation completed successfully.
+2025-11-07 18:16:53,292 - INFO - customerID           1
+gender               0
+SeniorCitizen        0
+Partner              0
+Dependents           0
+tenure               0
+PhoneService         0
+MultipleLines        0
+InternetService      0
+OnlineSecurity       0
+OnlineBackup         0
+DeviceProtection     0
+TechSupport          0
+StreamingTV          0
+StreamingMovies      0
+Contract             0
+PaperlessBilling     0
+PaymentMethod        0
+MonthlyCharges       0
+TotalCharges         0
+Churn                0
+YearStayed           0
+sim                  0
+SeniorCitizen_qt     0
+tenure_qt            0
+MonthlyCharges_qt    0
+YearStayed_qt        0
+dtype: int64
+2025-11-07 18:16:53,293 - INFO -    customerID  gender  SeniorCitizen Partner Dependents  tenure PhoneService  ... Churn YearStayed     sim SeniorCitizen_qt tenure_qt MonthlyCharges_qt YearStayed_qt
+0  7590-VHVEG  Female              0     Yes         No       1           No  ...    No       2015     Jio        -5.199338 -1.694923         -0.726606     -1.012474
+1  5575-GNVDE    Male              0      No         No      34          Yes  ...    No       2017  Airtel        -5.199338  0.124523         -0.269375      0.037646
+2  3668-QPYBK    Male              0      No         No       2          Yes  ...   Yes       2015      Vi        -5.199338 -1.250242         -0.371687     -1.012474
+3  7795-CFOCW    Male              0      No         No      45           No  ...    No       2018  Airtel        -5.199338  0.381675         -0.618078      0.326900
+4  9237-HQITU  Female              0      No         No       2          Yes  ...   Yes       2015  Airtel        -5.199338 -1.250242          0.018820     -1.012474
+5  9305-CDSKC  Female              0      No         No       8          Yes  ...   Yes       2015      Vi        -5.199338 -0.715218          1.107059     -1.012474
+6  1452-KIOVK    Male              0      No        Yes      22          Yes  ...    No       2016     Jio        -5.199338 -0.191865          0.622621     -0.296607
+7  6713-OKOMC  Female              0      No         No      10           No  ...    No       2015    BSNL        -5.199338 -0.607463         -0.729877     -1.012474
+8  7892-POOKP  Female              0     Yes         No      28          Yes  ...   Yes       2017  Airtel        -5.199338 -0.018820          1.425011      0.037646
+9  6388-TABGU    Male              0      No        Yes      62          Yes  ...    No       2020     Jio        -5.199338  0.901416         -0.283522      5.199338
+
+[10 rows x 27 columns]
+2025-11-07 18:16:53,306 - INFO - Square Root transformation completed successfully.
+2025-11-07 18:16:53,306 - INFO -       SeniorCitizen  tenure  MonthlyCharges  YearStayed  SeniorCitizen_sqrt  tenure_sqrt  MonthlyCharges_sqrt  YearStayed_sqrt
+0              True    True            True        True                True         True                 True             True
+1              True    True            True        True                True         True                 True             True
+2              True    True            True        True                True         True                 True             True
+3              True    True            True        True                True         True                 True             True
+4              True    True            True        True                True         True                 True             True
+...             ...     ...             ...         ...                 ...          ...                  ...              ...
+7038           True    True            True        True                True         True                 True             True
+7039           True    True            True        True                True         True                 True             True
+7040           True    True            True        True                True         True                 True             True
+7041           True    True            True        True                True         True                 True             True
+7042           True    True            True        True                True         True                 True             True
+
+[7043 rows x 8 columns]
+2025-11-07 18:16:53,311 - INFO - Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed',
+       'SeniorCitizen_log', 'tenure_log', 'MonthlyCharges_log',
+       'YearStayed_log'],
+      dtype='object')
+2025-11-07 18:16:53,311 - INFO - <class 'pandas.core.frame.DataFrame'>
+2025-11-07 18:16:53,311 - INFO - Log(+1) transformation completed successfully.
+2025-11-07 18:16:53,311 - INFO -       SeniorCitizen  tenure  MonthlyCharges  YearStayed  SeniorCitizen_log  tenure_log  MonthlyCharges_log  YearStayed_log
+0              True    True            True        True               True        True                True            True
+1              True    True            True        True               True        True                True            True
+2              True    True            True        True               True        True                True            True
+3              True    True            True        True               True        True                True            True
+4              True    True            True        True               True        True                True            True
+...             ...     ...             ...         ...                ...         ...                 ...             ...
+7038           True    True            True        True               True        True                True            True
+7039           True    True            True        True               True        True                True            True
+7040           True    True            True        True               True        True                True            True
+7041           True    True            True        True               True        True                True            True
+7042           True    True            True        True               True        True                True            True
+
+[7043 rows x 8 columns]
+2025-11-07 18:16:53,315 - INFO - SeniorCitizen     0
+tenure            0
+MonthlyCharges    0
+YearStayed        0
+dtype: int64
+2025-11-07 18:16:53,318 - INFO - Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'YearStayed',
+       'SeniorCitizen_exp', 'tenure_exp', 'MonthlyCharges_exp',
+       'YearStayed_exp'],
+      dtype='object')
+2025-11-07 18:16:53,318 - INFO - <class 'pandas.core.frame.DataFrame'>
+2025-11-07 18:16:53,318 - INFO - SeniorCitizen         7043
+tenure                7043
+MonthlyCharges        7043
+YearStayed            7043
+SeniorCitizen_exp     7043
+tenure_exp            7043
+MonthlyCharges_exp    7043
+YearStayed_exp           0
+dtype: int64
+2025-11-07 18:16:53,318 - INFO - exp transformation completed successfully.
+2025-11-07 18:16:53,320 - INFO - Cube root Root transformation completed successfully.
+2025-11-07 18:16:53,321 - INFO - Tanh root Root transformation completed successfully.
+2025-11-07 18:16:53,329 - INFO - Quantile rank transformation completed successfully.
+2025-11-07 18:34:14,645 - INFO - Quantile transformation completed successfully.
+2025-11-07 18:34:14,645 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 18:34:14,646 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 18:34:14,657 - INFO - Quantile transformation completed successfully.
+2025-11-07 18:34:14,658 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 18:34:14,658 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 18:59:01,439 - INFO - (7043, 23)
+2025-11-07 18:59:01,439 - INFO - Started
+2025-11-07 18:59:01,442 - ERROR - <class 'ValueError'> at line 21: Input columns ['SeniorCitizen'] have low variation for method 'iqr'. Try other capping methods or drop these columns.
+2025-11-07 18:59:01,442 - INFO - Befor checking the shape:(7043, 23)
+2025-11-07 18:59:01,442 - INFO - IsolationForest with capping has started......
+2025-11-07 18:59:01,665 - INFO - After checking the shape:(7043, 23)
+2025-11-07 18:59:01,665 - INFO - IsolationForest capping completed successfully.
+2025-11-07 18:59:01,668 - ERROR - Error in IsolationForest: unsupported operand type(s) for -: 'str' and 'str'
+2025-11-07 18:59:36,418 - INFO - (7043, 23)
+2025-11-07 18:59:36,418 - INFO - Started
+2025-11-07 18:59:36,421 - ERROR - <class 'ValueError'> at line 21: Input columns ['SeniorCitizen'] have low variation for method 'iqr'. Try other capping methods or drop these columns.
+2025-11-07 18:59:36,421 - INFO - Befor checking the shape:(7043, 23)
+2025-11-07 18:59:36,421 - INFO - IsolationForest with capping has started......
+2025-11-07 18:59:36,647 - INFO - After checking the shape:(7043, 23)
+2025-11-07 18:59:36,647 - INFO - IsolationForest capping completed successfully.
+2025-11-07 18:59:36,650 - ERROR - Error in IsolationForest: unsupported operand type(s) for -: 'str' and 'str'
+2025-11-07 19:02:05,693 - INFO - (7043, 23)
+2025-11-07 19:02:05,693 - INFO - Started
+2025-11-07 19:02:05,696 - ERROR - <class 'ValueError'> at line 21: Input columns ['SeniorCitizen'] have low variation for method 'iqr'. Try other capping methods or drop these columns.
+2025-11-07 19:02:05,696 - INFO - Befor checking the shape:(7043, 23)
+2025-11-07 19:02:05,696 - INFO - IsolationForest with capping has started......
+2025-11-07 19:02:05,921 - INFO - After checking the shape:(7043, 23)
+2025-11-07 19:02:05,921 - INFO - IsolationForest capping completed successfully.
+2025-11-07 19:02:05,923 - ERROR - Error in IsolationForest: unsupported operand type(s) for -: 'str' and 'str'
+2025-11-07 19:17:24,211 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:17:24,212 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:17:24,212 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 19:17:24,224 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:17:24,225 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:17:24,225 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 19:18:13,285 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:18:13,286 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:18:13,286 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 19:18:13,299 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:18:13,299 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:18:13,300 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 19:20:26,319 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:20:26,319 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:20:26,319 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 19:20:26,332 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:20:26,332 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:20:26,333 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 19:21:44,711 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:21:44,711 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:21:44,712 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 19:21:44,724 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:21:44,724 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:21:44,725 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 19:25:41,203 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:25:41,203 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:25:41,204 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 19:25:41,216 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:25:41,216 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:25:41,216 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 19:31:33,198 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:31:33,199 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:31:33,200 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 19:31:33,211 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:31:33,212 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:31:33,212 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 19:51:07,591 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:51:07,591 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:51:07,592 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 19:51:07,603 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:51:07,603 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:51:07,604 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 19:53:11,012 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:53:11,013 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:53:11,013 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 19:53:11,025 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:53:11,025 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:53:11,026 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 19:55:19,292 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:55:19,293 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:55:19,293 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 19:55:19,305 - INFO - Quantile transformation completed successfully.
+2025-11-07 19:55:19,306 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 19:55:19,306 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 20:01:24,882 - INFO - Quantile transformation completed successfully.
+2025-11-07 20:01:24,882 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 20:01:24,882 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 20:01:24,894 - INFO - Quantile transformation completed successfully.
+2025-11-07 20:01:24,894 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 20:01:24,895 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 20:09:30,617 - INFO - Quantile transformation completed successfully.
+2025-11-07 20:09:30,618 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 20:09:30,619 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 20:09:30,635 - INFO - Quantile transformation completed successfully.
+2025-11-07 20:09:30,635 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 20:09:30,636 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 21:32:41,376 - INFO - Quantile transformation completed successfully.
+2025-11-07 21:32:41,378 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 21:32:41,378 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 21:32:41,392 - INFO - Quantile transformation completed successfully.
+2025-11-07 21:32:41,393 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 21:32:41,394 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 21:37:11,324 - INFO - Quantile transformation completed successfully.
+2025-11-07 21:37:11,325 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 21:37:11,326 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 21:37:11,343 - INFO - Quantile transformation completed successfully.
+2025-11-07 21:37:11,343 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 21:37:11,344 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 21:40:17,980 - INFO - Quantile transformation completed successfully.
+2025-11-07 21:40:17,981 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 21:40:17,981 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 21:40:18,060 - INFO - Quantile transformation completed successfully.
+2025-11-07 21:40:18,060 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 21:40:18,060 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 21:44:34,927 - INFO - Quantile transformation completed successfully.
+2025-11-07 21:44:34,928 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 21:44:34,928 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 21:44:34,943 - INFO - Quantile transformation completed successfully.
+2025-11-07 21:44:34,944 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 21:44:34,944 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 21:48:05,659 - INFO - Quantile transformation completed successfully.
+2025-11-07 21:48:05,660 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 21:48:05,661 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 21:48:05,676 - INFO - Quantile transformation completed successfully.
+2025-11-07 21:48:05,676 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 21:48:05,677 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-07 22:38:55,493 - INFO - Quantile transformation completed successfully.
+2025-11-07 22:38:55,494 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 22:38:55,495 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-07 22:38:55,508 - INFO - Quantile transformation completed successfully.
+2025-11-07 22:38:55,509 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-07 22:38:55,509 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-08 11:19:33,683 - INFO - Quantile transformation completed successfully.
+2025-11-08 11:19:33,685 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-08 11:19:33,685 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-08 11:19:33,701 - INFO - Quantile transformation completed successfully.
+2025-11-08 11:19:33,702 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-08 11:19:33,702 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036
+2025-11-08 11:20:49,092 - INFO - Quantile transformation completed successfully.
+2025-11-08 11:20:49,093 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-08 11:20:49,094 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+2142                 64.85             1336.80                -0.147316              -0.038911
+1623                 97.20             5129.45                 0.995273               1.027297
+6074                 23.45               23.45                -0.963839              -2.013875
+1362                 70.20              237.95                -0.018820              -0.896799
+6754                 61.90               62.05                -0.184216              -1.521194
+1212                 69.55              521.35                -0.058999              -0.557741
+2722                 18.95              613.95                -2.747453              -0.479739
+4006                 19.80             1414.65                -1.509656               0.005634
+6791                 39.65              733.35                -0.646588              -0.397961
+5466                 19.95              219.50                -1.384628              -0.940656
+2025-11-08 11:20:49,111 - INFO - Quantile transformation completed successfully.
+2025-11-08 11:20:49,111 - INFO - MonthlyCharges_itimp       0
+TotalCharges_itimp         0
+MonthlyCharges_itimp_qt    0
+TotalCharges_itimp_qt      0
+dtype: int64
+2025-11-08 11:20:49,112 - INFO -       MonthlyCharges_itimp  TotalCharges_itimp  MonthlyCharges_itimp_qt  TotalCharges_itimp_qt
+185                  24.80               24.80                -0.848075              -1.883744
+2715                 25.25              996.45                -0.783330              -0.207805
+3825                 19.35             1031.70                -2.119668              -0.180580
+1807                 76.35               76.35                 0.231828              -1.309557
+132                  50.55             3260.10                -0.419741               0.547886
+1263                 89.60             6127.60                 0.670557               1.369406
+3732                 77.15             1759.40                 0.247769               0.184717
+1672                 72.10             5016.65                 0.089119               0.989503
+811                 104.00             7250.15                 1.346386               1.769601
+2526                 19.40               19.40                -2.053336              -2.921036

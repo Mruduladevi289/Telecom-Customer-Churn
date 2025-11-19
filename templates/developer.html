@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeety Mrudula Devi | Data Scientist</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #ffffffee;
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      padding: 30px 40px;
+      transition: all 0.3s ease;
+    }
+
+    .container:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    header {
+      text-align: center;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #cfd9df;
+    }
+
+    header img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #1a73e8;
+      box-shadow: 0 4px 12px rgba(26, 115, 232, 0.3);
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin: 15px 0 5px;
+      color: #1a237e;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #555;
+      font-style: italic;
+    }
+
+    section {
+      margin: 30px 0;
+    }
+
+    h2 {
+      color: #1a73e8;
+      font-size: 1.6rem;
+      border-left: 6px solid #1a73e8;
+      padding-left: 10px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .skill-badge {
+      background: linear-gradient(90deg, #1a73e8, #3f51b5);
+      color: white;
+      border-radius: 25px;
+      padding: 8px 16px;
+      font-weight: 500;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .skill-badge:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 10px rgba(63, 81, 181, 0.3);
+    }
+
+    .contact a {
+      color: #1a73e8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-style: italic;
+      color: #fff;
+      background: linear-gradient(90deg, #1a73e8, #3f51b5);
+      padding: 15px;
+      border-radius: 0 0 20px 20px;
+      box-shadow: 0 -2px 15px rgba(26, 115, 232, 0.2);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px;
+      }
+      header img {
+        width: 120px;
+        height: 120px;
+      }
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <!-- ✅ Use this for Flask -->
+      <img src="{{ url_for('static', filename='image/mrudula.jpeg') }}" alt="Developer Photo">
+      <!-- ✅ OR use this line if testing directly in browser -->
+      <!-- <img src="static/Mrudula.jpeg" alt="Jeety Mrudula Devi"> -->
+
+      <h1>Jeety Mrudula Devi</h1>
+      <p>A passionate Data Scientist and Machine Learning Developer, driven by transforming data into actionable insights and building intelligent AI systems that make a real impact.</p>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        An enthusiastic Machine Learning Developer with a strong background in predictive modeling, deep learning, and statistical analysis. 
+        Experienced in building scalable ML systems, integrating data preprocessing, feature selection, and model optimization, followed by deployment via Flask APIs or Docker. 
+        Passionate about bridging the gap between data science research and real-world applications.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills & Technologies</h2>
+      <div class="skills">
+        <span class="skill-badge">Python</span>
+        <span class="skill-badge">NumPy</span>
+        <span class="skill-badge">Seaborn</span>
+        <span class="skill-badge">Matplotlib</span>
+        <span class="skill-badge">OpenCV</span>
+        <span class="skill-badge">Scikit-Learn</span>
+        <span class="skill-badge">Feature Engineering</span>
+        <span class="skill-badge">Feature Selection</span>
+        <span class="skill-badge">XGBoost</span>
+        <span class="skill-badge">Model Deployment</span>
+        <span class="skill-badge">Flask</span>
+        <span class="skill-badge">Data Visualization</span>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:mrudula289@gmail.com">mrudula289@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/mrudula-devi-jeety-4740aa72/" target="_blank">linkedin.com/in/mrudula-devi-jeety</a></p>
+      <p>GitHub: <a href="https://github.com/Mruduladevi289" target="_blank">github.com/Mruduladevi289</a></p>
+    </section>
+
+    <footer>
+      “Transforming raw data into intelligent, actionable insights.”
+    </footer>
+  </div>
+
+</body>
+</html>
